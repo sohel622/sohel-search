@@ -16,6 +16,7 @@ are skipped with a clear log line.
 import argparse, hashlib, html as htmlmod, json, os, re, sys, time
 import urllib.error, urllib.parse, urllib.request
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -92,7 +93,7 @@ def is_bad(*texts):
     return any(d in blob for d in BAD_DOMAINS)
 
 
-def get(url, timeout=35):
+def get(url, timeout=10):
     req = urllib.request.Request(url, headers=UA)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
@@ -191,7 +192,7 @@ def fetch_videos(topic, limit):
             break
         try:
             page = get("https://www.youtube.com/results?search_query="
-                       + urllib.parse.quote(qq), timeout=40).decode("utf-8", "ignore")
+                       + urllib.parse.quote(qq), timeout=12).decode("utf-8", "ignore")
         except Exception as e:
             print("videos ERR", qq, repr(e)[:100]); break
         pairs += re.findall(
@@ -229,12 +230,11 @@ def fetch_websites(topic, limit):
             break
         try:
             page = get("https://html.duckduckgo.com/html/?q="
-                       + urllib.parse.quote(qq)).decode("utf-8", "ignore")
+                       + urllib.parse.quote(qq), timeout=8).decode("utf-8", "ignore")
             pairs += re.findall(
                 r'class="result__a"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', page, re.S)
         except Exception as e:
             print("websites DDG ERR", qq, repr(e)[:100])
-        time.sleep(1)
     if len(pairs) < limit:  # supplement with Bing result parsing
       for qq in (q, q + " Bangladesh", q + " guide"):
         if len(pairs) >= limit:
@@ -242,7 +242,7 @@ def fetch_websites(topic, limit):
         try:
             import base64
             page = get("https://www.bing.com/search?q="
-                       + urllib.parse.quote(qq)).decode("utf-8", "ignore")
+                       + urllib.parse.quote(qq), timeout=8).decode("utf-8", "ignore")
             for href, raw_title in re.findall(
                     r'<h2[^>]*><a[^>]+href="([^"]+)"[^>]*>(.*?)</a>',
                     page, re.S):
@@ -258,7 +258,6 @@ def fetch_websites(topic, limit):
                 pairs.append((href, raw_title))
         except Exception as e:
             print("websites Bing ERR", qq, repr(e)[:100])
-        time.sleep(1)
     for href, raw_title in pairs:
         href = htmlmod.unescape(href)
         m = re.search(r"[?&]uddg=([^&]+)", href)
@@ -290,7 +289,7 @@ class RateLimited(Exception):
 def tg_send_photo(token, chat, photo_url, caption):
     import uuid
     req = urllib.request.Request(photo_url, headers=UA)
-    with urllib.request.urlopen(req, timeout=40) as r:
+    with urllib.request.urlopen(req, timeout=20) as r:
         data = r.read()
         ctype = r.headers.get_content_type() or "image/jpeg"
     if len(data) > 9 * 1024 * 1024:
@@ -309,7 +308,7 @@ def tg_send_photo(token, chat, photo_url, caption):
         "https://api.telegram.org/bot" + token + "/sendPhoto", data=body,
         headers={"Content-Type": "multipart/form-data; boundary=" + boundary})
     try:
-        with urllib.request.urlopen(req, timeout=90) as r:
+        with urllib.request.urlopen(req, timeout=60) as r:
             res = json.load(r)
     except urllib.error.HTTPError as e:
         try:
@@ -375,14 +374,23 @@ def main():
     print("topics:", [t[0] for t in topics], "catalog before:", dict(before),
           "total", len(items))
 
-    fresh = []
-    for topic in topics:
-        per = FETCH_PER_TYPE // len(topics)  # 20 per topic = 80 per type
-        fresh += fetch_images(topic, per)
-        fresh += fetch_songs(topic, per)
-        fresh += fetch_videos(topic, per)
-        fresh += fetch_websites(topic, per)
-        time.sleep(0.5)
+    # Fetch all 4 topics x 4 types in parallel (was fully sequential:
+    # one slow/blocked source with a 35-40s timeout stalled the whole
+    # round for minutes). Results are gathered in submission order, so
+    # candidate order, caps, filters and dedupe are unchanged.
+    per = FETCH_PER_TYPE // len(topics)  # 20 per topic = 80 per type
+    jobs = []
+    with ThreadPoolExecutor(max_workers=16) as pool:
+        for topic in topics:
+            for fn in (fetch_images, fetch_songs, fetch_videos,
+                       fetch_websites):
+                jobs.append((fn.__name__, topic[0], pool.submit(fn, topic, per)))
+        fresh = []
+        for name, topic_name, fut in jobs:
+            try:
+                fresh += fut.result()
+            except Exception as e:
+                print(name, "ERR", topic_name, repr(e)[:100])
 
     added = []
     added_counts = Counter()
