@@ -1,5 +1,47 @@
 [
  {
+  "id": "web_b3aa76ab1abc6f2c",
+  "type": "website",
+  "title": "Jugantor | বাংলা নিউজ | বাংলাদেশের সর্বশেষ খবর | ব্রেকিং নিউজ",
+  "keywords": "বাংলাদেশ Bangladesh Dhaka ঢাকা website ওয়েবসাইট jugantor | বাংলা নিউজ | বাংলাদেশের সর্বশেষ খবর | ব্রেকিং নিউজ",
+  "category": "বাংলাদেশ",
+  "url": "https://www.jugantor.com/",
+  "thumb_url": "",
+  "source_url": "https://www.jugantor.com/",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1797598577518
+ },
+ {
+  "id": "web_8b8cc6b27608ac76",
+  "type": "website",
+  "title": "Browse Articles | Nature",
+  "keywords": "প্রকৃতি nature green পাহাড় নদী website ওয়েবসাইট browse articles | nature",
+  "category": "প্রকৃতি",
+  "url": "https://preview-www.nature.com/nature/articles",
+  "thumb_url": "",
+  "source_url": "https://preview-www.nature.com/nature/articles",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1797598577503
+ },
+ {
+  "id": "vid_0r1_Rp0yMFw",
+  "type": "video",
+  "title": "কাস্টমার নিজেই টাকা দিয়ে যাবে! ৫টি হাই-ডিমান্ড ব্যবসা | Small Business Ideas",
+  "keywords": "ভিডিও video youtube ব্যবসা business market বাজার কাস্টমার নিজেই টাকা দিয়ে যাবে! ৫টি হাই-ডিমান্ড ব্যবসা | small business ideas",
+  "category": "ভিডিও",
+  "url": "https://www.youtube.com/watch?v=0r1_Rp0yMFw",
+  "thumb_url": "https://i.ytimg.com/vi/0r1_Rp0yMFw/hqdefault.jpg",
+  "source_url": "https://www.youtube.com/watch?v=0r1_Rp0yMFw",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1797598514190
+ },
+ {
   "id": "web_96da84317fec5a9f",
   "type": "website",
   "title": "#spacefiction on Instagram | Hashtags",
