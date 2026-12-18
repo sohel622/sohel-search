@@ -2,8 +2,15 @@ name: Collect search items
 
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    # GitHub drops most "*/5" schedule runs, so start once an hour
+    # (off-peak minute) and loop inside the job every 5 minutes instead.
+    - cron: "7 * * * *"
   workflow_dispatch:
+    inputs:
+      loops:
+        description: "How many collect rounds (5 minutes apart)"
+        required: false
+        default: "11"
 
 concurrency:
   group: collect
@@ -15,7 +22,7 @@ permissions:
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
 
@@ -23,20 +30,33 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Collect new items into catalog and Telegram channel
+      - name: Collect every 5 minutes (loop inside job)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL_ID: "-1005990475844"
-        run: python3 collector.py
-
-      - name: Commit catalog if changed
+          LOOPS: ${{ inputs.loops || '11' }}
         run: |
-          if git diff --quiet -- catalog.json; then
-            echo "catalog.json unchanged, nothing to commit"
-            exit 0
-          fi
+          case "$LOOPS" in
+            ''|*[!0-9]*) LOOPS=11 ;;
+          esac
+          if [ "$LOOPS" -lt 1 ]; then LOOPS=1; fi
+          if [ "$LOOPS" -gt 11 ]; then LOOPS=11; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add catalog.json
-          git commit -m "collector: update catalog $(date -u +%Y-%m-%dT%H:%MZ)"
-          git push
+          for i in $(seq 1 "$LOOPS"); do
+            echo "=== collect round $i of $LOOPS at $(date -u +%Y-%m-%dT%H:%M:%SZ) ==="
+            python3 collector.py || echo "collector failed in round $i, continuing"
+            if git diff --quiet -- catalog.json; then
+              echo "catalog.json unchanged in round $i, nothing to commit"
+            else
+              git add catalog.json
+              git commit -m "collector: update catalog $(date -u +%Y-%m-%dT%H:%MZ)"
+              git pull --rebase origin main || git rebase --abort || true
+              git push || { git pull --rebase origin main || git rebase --abort || true; git push; } || echo "push failed in round $i, will retry next round"
+            fi
+            if [ "$i" -lt "$LOOPS" ]; then
+              echo "sleeping 300s before next round"
+              sleep 300
+            fi
+          done
+          echo "all $LOOPS rounds done"
