@@ -1,5 +1,47 @@
 [
  {
+  "id": "web_9ea3e5d313aecbe2",
+  "type": "website",
+  "title": "Cosmoscope: Interactive 3D Map of the Universe in Real Time",
+  "keywords": "মহাকাশ space stars তারা website ওয়েবসাইট cosmoscope: interactive 3d map of the universe in real time",
+  "category": "মহাকাশ",
+  "url": "https://www.cosmoscope.space/",
+  "thumb_url": "",
+  "source_url": "https://www.cosmoscope.space/",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1797649365595
+ },
+ {
+  "id": "web_d7a2afb3e1e927e7",
+  "type": "website",
+  "title": "3D Universe Explorer: Free in Your Browser | Space Time",
+  "keywords": "মহাকাশ space stars তারা website ওয়েবসাইট 3d universe explorer: free in your browser | space time",
+  "category": "মহাকাশ",
+  "url": "https://space.pointdynamics.com/",
+  "thumb_url": "",
+  "source_url": "https://space.pointdynamics.com/",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1797649365595
+ },
+ {
+  "id": "web_c4793b9a32a3471b",
+  "type": "website",
+  "title": "Eyes on the Solar System - NASA/JPL",
+  "keywords": "মহাকাশ space stars তারা website ওয়েবসাইট eyes on the solar system - nasa/jpl",
+  "category": "মহাকাশ",
+  "url": "https://eyes.nasa.gov/apps/solar-system/",
+  "thumb_url": "",
+  "source_url": "https://eyes.nasa.gov/apps/solar-system/",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1797649365595
+ },
+ {
   "id": "vid_u4dQNtYNfrg",
   "type": "video",
   "title": "2025 Kawasaki H2 SX SE Review | Daily Rider",
