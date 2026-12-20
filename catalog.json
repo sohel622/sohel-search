@@ -1,5 +1,47 @@
 [
  {
+  "id": "web_c34a1014c64e1f5c",
+  "type": "website",
+  "title": "Travel Guides to Cities Around the World | Condé Nast Traveler",
+  "keywords": "ভ্রমণ travel পাহাড় সমুদ্র website ওয়েবসাইট travel guides to cities around the world | condé nast traveler",
+  "category": "ভ্রমণ",
+  "url": "https://www.cntraveler.com/destinations",
+  "thumb_url": "",
+  "source_url": "https://www.cntraveler.com/destinations",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1797729272428
+ },
+ {
+  "id": "web_6b7ec14a75310e86",
+  "type": "website",
+  "title": "Travel Guides: Travel Tips & Ideas - KAYAK",
+  "keywords": "ভ্রমণ travel পাহাড় সমুদ্র website ওয়েবসাইট travel guides: travel tips & ideas - kayak",
+  "category": "ভ্রমণ",
+  "url": "https://www.kayak.com/travelguides?msockid=04f9fd43b8b86f6c0594e576b9b26e23",
+  "thumb_url": "",
+  "source_url": "https://www.kayak.com/travelguides?msockid=04f9fd43b8b86f6c0594e576b9b26e23",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1797729272428
+ },
+ {
+  "id": "web_b914caa65fa0bdcd",
+  "type": "website",
+  "title": "Travel Guides by AFAR: Resources to Plan Your Trip - AFAR",
+  "keywords": "ভ্রমণ travel পাহাড় সমুদ্র website ওয়েবসাইট travel guides by afar: resources to plan your trip - afar",
+  "category": "ভ্রমণ",
+  "url": "https://www.afar.com/travel-guides",
+  "thumb_url": "",
+  "source_url": "https://www.afar.com/travel-guides",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1797729272428
+ },
+ {
   "id": "vid_6fll5T6njmo",
   "type": "video",
   "title": "BETWEEN FLOWERS",
