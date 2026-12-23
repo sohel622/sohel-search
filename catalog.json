@@ -1,5 +1,47 @@
 [
  {
+  "id": "web_871a630e9a9af49a",
+  "type": "website",
+  "title": "আজকের সর্বশেষ খবর, ব্রেকিং নিউজ | Latest news, Breaking news",
+  "keywords": "বাংলাদেশ Bangladesh Dhaka ঢাকা website ওয়েবসাইট আজকের সর্বশেষ খবর, ব্রেকিং নিউজ | latest news, breaking news",
+  "category": "বাংলাদেশ",
+  "url": "https://www.dhakapost.com/latest-news",
+  "thumb_url": "",
+  "source_url": "https://www.dhakapost.com/latest-news",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798009834007
+ },
+ {
+  "id": "web_8702f510a7602d0a",
+  "type": "website",
+  "title": "আজকের খবর, আপডেট নিউজ | Latest news, Online update",
+  "keywords": "বাংলাদেশ Bangladesh Dhaka ঢাকা website ওয়েবসাইট আজকের খবর, আপডেট নিউজ | latest news, online update",
+  "category": "বাংলাদেশ",
+  "url": "https://www.ittefaq.com.bd/latest-news",
+  "thumb_url": "",
+  "source_url": "https://www.ittefaq.com.bd/latest-news",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798009834007
+ },
+ {
+  "id": "vid_jzmZVH6z3p0",
+  "type": "video",
+  "title": "কম পুঁজির 3 গ্রামের ব্যবসা  | TOP 3 LOW INVESTMENT PROFITABLE SMALL BUSINESS IDEAS FOR VILLAGE",
+  "keywords": "ভিডিও video youtube ব্যবসা business market বাজার কম পুঁজির 3 গ্রামের ব্যবসা  | top 3 low investment profitable small business ideas for village",
+  "category": "ভিডিও",
+  "url": "https://www.youtube.com/watch?v=jzmZVH6z3p0",
+  "thumb_url": "https://i.ytimg.com/vi/jzmZVH6z3p0/hqdefault.jpg",
+  "source_url": "https://www.youtube.com/watch?v=jzmZVH6z3p0",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798009770781
+ },
+ {
   "id": "web_64f9d93d0e23824b",
   "type": "website",
   "title": "Moshup Beach on Instagram • Photos and Videos",
