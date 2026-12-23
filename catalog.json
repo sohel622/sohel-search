@@ -1,5 +1,61 @@
 [
  {
+  "id": "web_42fca99e12c26d4c",
+  "type": "website",
+  "title": "Displaying YouTube LiveChat Comments on Stream - OBS",
+  "keywords": "বাংলাদেশ Bangladesh Dhaka ঢাকা website ওয়েবসাইট displaying youtube livechat comments on stream - obs",
+  "category": "বাংলাদেশ",
+  "url": "https://obsproject.com/forum/threads/displaying-youtube-livechat-comments-on-stream-without-streamyard-free.144897/",
+  "thumb_url": "",
+  "source_url": "https://obsproject.com/forum/threads/displaying-youtube-livechat-comments-on-stream-without-streamyard-free.144897/",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798057955167
+ },
+ {
+  "id": "web_f2f589733cd64f51",
+  "type": "website",
+  "title": "Display obs dock for YouTube live chat on stream",
+  "keywords": "বাংলাদেশ Bangladesh Dhaka ঢাকা website ওয়েবসাইট display obs dock for youtube live chat on stream",
+  "category": "বাংলাদেশ",
+  "url": "https://obsproject.com/forum/threads/display-obs-dock-for-youtube-live-chat-on-stream.185018/",
+  "thumb_url": "",
+  "source_url": "https://obsproject.com/forum/threads/display-obs-dock-for-youtube-live-chat-on-stream.185018/",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798057955167
+ },
+ {
+  "id": "web_395cfe0405d5ef8d",
+  "type": "website",
+  "title": "Watching videos with branded content, sponsorships & endorsements",
+  "keywords": "বাংলাদেশ Bangladesh Dhaka ঢাকা website ওয়েবসাইট watching videos with branded content, sponsorships & endorsements",
+  "category": "বাংলাদেশ",
+  "url": "https://support.google.com/youtube/answer/10588440?hl=en",
+  "thumb_url": "",
+  "source_url": "https://support.google.com/youtube/answer/10588440?hl=en",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798057955167
+ },
+ {
+  "id": "web_ba446ef5c9b46d0c",
+  "type": "website",
+  "title": "Vulgar language policy - YouTube Help",
+  "keywords": "বাংলাদেশ Bangladesh Dhaka ঢাকা website ওয়েবসাইট vulgar language policy - youtube help",
+  "category": "বাংলাদেশ",
+  "url": "https://support.google.com/youtube/answer/10072685?hl=en",
+  "thumb_url": "",
+  "source_url": "https://support.google.com/youtube/answer/10072685?hl=en",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798057955167
+ },
+ {
   "id": "vid_eM5OfWVaZnM",
   "type": "video",
   "title": "Annapurna Bhandar Status Check Online | Annapurna Bhandar Online Status Check | Under Enquiry",
@@ -62650,9 +62706,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/9ee5e29e-5577-4cdb-8513-82888888d24b/thumb/",
   "source_url": "https://commons.wikimedia.org/w/index.php?curid=101906723",
   "license": "by-sa 4.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC11rLDC12tf07NvL_ShHwrRWFtMSJAAC6hlrGypLYFUxN9jjn920ugEAAwIAA3cAAz0E",
+  "tg_message_id": 2909,
   "created": 1797569937217
  },
  {
@@ -62665,9 +62721,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/c6ed8b56-744a-4095-9e4f-20b49681a280/thumb/",
   "source_url": "https://commons.wikimedia.org/w/index.php?curid=101906703",
   "license": "by-sa 4.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC15rLDC640A1dBQJ0Ea_OY2ApEN0cAAC6xlrGypLYFXZkiu_wMIJjQEAAwIAA3cAAz0E",
+  "tg_message_id": 2910,
   "created": 1797569937217
  },
  {
@@ -62680,9 +62736,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/c9835c54-4b1e-41f9-9e90-5953e80a393b/thumb/",
   "source_url": "https://commons.wikimedia.org/w/index.php?curid=102777092",
   "license": "cc0 1.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC19rLDDAhcSyAq13ELYgiZqTmWrpEQAC7BlrGypLYFUD5Qw1mQp9EQEAAwIAA3cAAz0E",
+  "tg_message_id": 2911,
   "created": 1797569937217
  },
  {
@@ -62695,9 +62751,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/adf2f151-b3af-4872-ad3b-41f6c2737bc4/thumb/",
   "source_url": "https://commons.wikimedia.org/w/index.php?curid=102777063",
   "license": "cc0 1.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2BrLDDGuLvBDsIymasuXUSCt2WqMwAC7RlrGypLYFXMf2qozZ_ZswEAAwIAA3cAAz0E",
+  "tg_message_id": 2912,
   "created": 1797569937217
  },
  {
@@ -62710,9 +62766,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/8360f00c-8ac3-4012-8278-a8bbf490f448/thumb/",
   "source_url": "https://commons.wikimedia.org/w/index.php?curid=102983165",
   "license": "cc0 1.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2FrLDDMaUmfYc3QVKp0bp4qLEOEzAAC7hlrGypLYFX2C8mR54CxTgEAAwIAA3cAAz0E",
+  "tg_message_id": 2913,
   "created": 1797569937217
  },
  {
@@ -62725,9 +62781,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/7d82f961-6a84-4702-a1d1-835c544f60e0/thumb/",
   "source_url": "https://commons.wikimedia.org/w/index.php?curid=103731253",
   "license": "cc0 1.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2JrLDDTAS5yl82UxVIuRe5dnK-LEgAC7xlrGypLYFVFmqYyzOR_MAEAAwIAA3cAAz0E",
+  "tg_message_id": 2914,
   "created": 1797569937217
  },
  {
@@ -62740,9 +62796,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/20295360-0e07-4e65-a712-41de24e7b71e/thumb/",
   "source_url": "https://www.flickr.com/photos/72739078@N00/16108651260",
   "license": "by 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2NrLDDXLfC9leiCzH_D0mvG9wa4IQAC8BlrGypLYFX1tI5eC0lN9gEAAwIAA3kAAz0E",
+  "tg_message_id": 2915,
   "created": 1797569937212
  },
  {
@@ -62755,9 +62811,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/ef/26/1eef2600-29f4-5423-3052-26874afd2947/25UMGIM46050.rgb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/2c/7f/ae2c7fbb-d09d-a0bc-d35a-f4ef5d039219/mzaf_18359185928576899082.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/missing/1802103958?i=1802104209&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2RrLDDcB0J-pcbWGzHQq5oQGNpo7gAC8RlrGypLYFX9UkScCt2SJAEAAwIAA3gAAz0E",
+  "tg_message_id": 2916,
   "created": 1797569937155
  },
  {
@@ -62770,9 +62826,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/95/c0/a495c0cf-6e6a-7af5-308d-1cf8c9931fd6/07UMGIM03315.rgb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/97/c2/c797c207-28c7-1683-598e-9925e0712755/mzaf_2544465365523764275.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/the-way-i-are-feat-keri-hilson-d-o-e/1440748593?i=1440748894&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2VrLDDgd3uXiiNoiKU4FxPRoEqy0wAC8hlrGypLYFXZ8W4uQwIYiAEAAwIAA3gAAz0E",
+  "tg_message_id": 2917,
   "created": 1797569937155
  },
  {
@@ -62785,9 +62841,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/e6/06/ebe606da-e00f-82d3-47f3-b79904eed541/17UM1IM24651.rgb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/4c/66/ec4c6665-6fdd-e31f-984d-60ab919e865b/mzaf_11118961438428757175.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/ready-for-it/1440933849?i=1440934248&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2ZrLDDkfiyDIza4f_r0JxTGZfjnWAAC8xlrGypLYFUh8hCgiSpvAwEAAwIAA3gAAz0E",
+  "tg_message_id": 2918,
   "created": 1797569937155
  },
  {
@@ -62800,9 +62856,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/eb/31/caeb3173-eaf0-0cd5-65ea-585adfe312ba/075679745156.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/c0/0f/42c00f8b-fff6-2529-70c3-861c21143c0a/mzaf_2842108628707526245.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/last-last/1623677591?i=1623677811&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2drLDDoK9HWc6LccvAOMeFcjFol-wAC9BlrGypLYFVlImr5fQUxwAEAAwIAA3gAAz0E",
+  "tg_message_id": 2919,
   "created": 1797569937155
  },
  {
@@ -62815,9 +62871,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/74/c9/5374c99e-cff1-61a6-ca0f-fa1219d050a0/886443854406.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/47/cc/0747ccec-20fe-0617-3639-4381c4910e44/mzaf_16058569210401542525.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/mirrors/1441493446?i=1441493608&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2hrLDDseIeQZcIUimA9AAGQMWhmOrkAAvUZaxsqS2BVlFilbMkj_gQBAAMCAAN4AAM9BA",
+  "tg_message_id": 2920,
   "created": 1797569937155
  },
  {
@@ -62830,9 +62886,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bd/da/4d/bdda4db8-9628-3aaa-e14e-c6e30457bcc0/00602557442908.rgb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/29/d5/7929d5c5-1428-1322-f672-4882fc3987b7/mzaf_17488775720127027678.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/it-aint-me/1444631463?i=1444631771&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2lrLDDwTSveuL0Otab64bcLjG6R6QAC9hlrGypLYFUajWgJdLPp3wEAAwIAA3gAAz0E",
+  "tg_message_id": 2921,
   "created": 1797569937155
  },
  {
@@ -62845,9 +62901,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/ec/27/73ec2771-a008-e55b-8ccd-faf6257d5cd0/093624932178.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/c4/62/74c462b7-3f9b-c744-7b27-75dc13e956a8/mzaf_17956135004516972137.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/cant-stop/945578420?i=945578427&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2prLDD1OAsGd1Lm92Vu2vphchxq2AAC9xlrGypLYFV-loDVp6J_SAEAAwIAA3gAAz0E",
+  "tg_message_id": 2922,
   "created": 1797569937155
  },
  {
@@ -62860,9 +62916,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/be/ca/11beca85-d1fa-ff53-b0be-ca07a6c29deb/21UMGIM20318.rgb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/e2/fb/31e2fb9f-970a-3fda-77e6-3b5d1f9da862/mzaf_1633252258130128230.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/el-makin%C3%B3n/1560071303?i=1560071629&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2trLDD6E2e_3_5msYTdGOc26a-pgQAC-BlrGypLYFV836z2CK0tuAEAAwIAA3gAAz0E",
+  "tg_message_id": 2923,
   "created": 1797569937155
  },
  {
@@ -62875,9 +62931,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/98/d8/a798d867-344d-2bf2-fbfe-d2d1412dcef8/14UMDIM03793.rgb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/79/81/c7798117-a0f6-0695-275f-95fd3ef4fdf4/mzaf_9965434137419857797.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/style/1440933512?i=1440933520&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC2xrLDD-CBn8OlXVJ_bZ51ydVaQ1zwAC-RlrGypLYFUYoTV3n1jEWQEAAwIAA3gAAz0E",
+  "tg_message_id": 2924,
   "created": 1797569937155
  },
  {
@@ -62890,9 +62946,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/08/94/0908946e-cf88-e411-708d-a019401a01f1/5051083064316.png/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/b3/d9/b1b3d95c-96ef-4c1b-70f8-fffe706ecff0/mzaf_14792514948997773.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/health/1779526114?i=1779526117&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC21rLDECEkxJ32EBKbQD_ahb2z-N8gAC-hlrGypLYFUEoc86sivAYgEAAwIAA3gAAz0E",
+  "tg_message_id": 2925,
   "created": 1797569937155
  },
  {
@@ -62905,9 +62961,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d0/bd/bb/d0bdbb61-184e-a876-1734-41ce615bd981/192914977360.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/ec/bf/97/ecbf97f9-25f7-719d-c9c9-70bcb5c54e8e/mzaf_1166722129797560195.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/health/1438599141?i=1438599145&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC25rLDEGPg_ZJsfUgl2Tafc5nfBmLAAC-xlrGypLYFVbWo7qyq5XtQEAAwIAA3gAAz0E",
+  "tg_message_id": 2926,
   "created": 1797569937155
  },
  {
@@ -62920,9 +62976,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dc/ff/35/dcff351e-4110-cc2a-1595-5aabb3f30310/4250523810280.png/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/36/aa/50/36aa5027-9ba0-1f0d-2902-ce074dc32327/mzaf_9473637509508605646.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/health/1536584783?i=1536584784&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC29rLDEKDsXqMTQAAY81kfJ3VPnwBvAAAvwZaxsqS2BVT-DccOuES8MBAAMCAAN4AAM9BA",
+  "tg_message_id": 2927,
   "created": 1797569937155
  },
  {
@@ -62935,9 +62991,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/96/9e/ba969e5d-857d-bbda-08e2-edc08642d188/196872772869.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/47/dc/4447dc05-b937-a387-61f9-ce11102b4350/mzaf_17140788276926770540.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/coqueta/1786262009?i=1786262016&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3BrLDEOC760UkyunnbnQEy_sZDWAgAC_RlrGypLYFV9BamS7RaJYQEAAwIAA3gAAz0E",
+  "tg_message_id": 2928,
   "created": 1797569937155
  },
  {
@@ -62950,9 +63006,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/63/0a/30/630a30c1-d983-e16b-2664-c39c276d6da6/5059137853749_cover.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/62/9f/70/629f70fb-2d9b-f5a2-22ba-1a332b3d0a28/mzaf_8007125995862122448.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/health/1456056633?i=1456056651&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3FrLDETDLCploNVHEDQpMwFrAfrBQAC_hlrGypLYFUkSDr1kvpcZwEAAwIAA3gAAz0E",
+  "tg_message_id": 2929,
   "created": 1797569937155
  },
  {
@@ -62965,9 +63021,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/aa/59/00/aa59004a-e512-64df-6ceb-4e22c6bfbfd7/mzi.zvtxsdpu.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/db/f8/28dbf82b-8b04-89db-701e-e2ff79f409b8/mzaf_17609658698036629341.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/superstar-feat-matthew-santos/269746624?i=269746765&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3JrLDEXyyLP8ppQMEFoiihVgAXGJQAC_xlrGypLYFWvqp0d6vjDuQEAAwIAA3gAAz0E",
+  "tg_message_id": 2930,
   "created": 1797569937155
  },
  {
@@ -62980,9 +63036,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/aa/7c/54/aa7c54ad-35b0-fc35-caf5-07eaf30baca6/886448164586.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/20/27/b6202734-e037-f200-6ec0-f5176f6f1a32/mzaf_1312752883227525333.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/call-you-mine-feat-bebe-rexha/1489350461?i=1489350663&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3NrLDEbzSCjUCfdtfEC7VAloTGP7wADGmsbKktgVfo4EVjmQvxoAQADAgADeAADPQQ",
+  "tg_message_id": 2931,
   "created": 1797569937155
  },
  {
@@ -62995,9 +63051,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/93/84/bc/9384bc87-d4b9-3af3-4fd1-0e1ed576d9cc/886448664901.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/5d/24/a55d24c6-58e5-123c-b6cb-899b4cec119d/mzaf_10355025517979210928.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/fire-for-you/1525019203?i=1525019208&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3RrLDEf7gHJ5kQZbYAkmDCOromdXQACARprGypLYFVVqssT5k5vYwEAAwIAA3gAAz0E",
+  "tg_message_id": 2932,
   "created": 1797569937155
  },
  {
@@ -63177,9 +63233,9 @@
   "url": "https://www.youtube.com/watch?v=Vn41LQAhHLU",
   "thumb_url": "https://i.ytimg.com/vi/Vn41LQAhHLU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=Vn41LQAhHLU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3VrLDEj3zfvGNGqmxzv3XDNJpdMVwACAhprGypLYFW-cL4lcNLaMwEAAwIAA20AAz0E",
+  "tg_message_id": 2933,
   "created": 1797569359946
  },
  {
@@ -63191,9 +63247,9 @@
   "url": "https://www.youtube.com/watch?v=xzusELQ8lJU",
   "thumb_url": "https://i.ytimg.com/vi/xzusELQ8lJU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=xzusELQ8lJU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3ZrLDEnPdbjLpMxuZkUI00Pyc7MzQACAxprGypLYFUxU3SPOVDhJgEAAwIAA20AAz0E",
+  "tg_message_id": 2934,
   "created": 1797569359946
  },
  {
@@ -63205,9 +63261,9 @@
   "url": "https://www.youtube.com/watch?v=h5yNXyg_wU4",
   "thumb_url": "https://i.ytimg.com/vi/h5yNXyg_wU4/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=h5yNXyg_wU4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3drLDErWDacqjDZScWzOMpKG_AwGQACBBprGypLYFXKE3U-0IlHhAEAAwIAA20AAz0E",
+  "tg_message_id": 2935,
   "created": 1797569359946
  },
  {
@@ -63219,9 +63275,9 @@
   "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
   "thumb_url": "https://i.ytimg.com/vi/Wb8Tq_HD4E8/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBeFrK_1DH0I3KjxV5qqIBpq543b4zAACUBRrGypLYFXegXPqVv6cTwEAAwIAA20AAz0E",
+  "tg_message_id": 2936,
   "created": 1797569359946
  },
  {
@@ -63233,9 +63289,9 @@
   "url": "https://www.youtube.com/watch?v=Dp2OqbNz9yQ",
   "thumb_url": "https://i.ytimg.com/vi/Dp2OqbNz9yQ/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=Dp2OqbNz9yQ",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3lrLDEyU6SlmlilQeb1tAtmWkmTOgACBRprGypLYFWgHzDQvPEhtwEAAwIAA20AAz0E",
+  "tg_message_id": 2937,
   "created": 1797569359946
  },
  {
@@ -63247,9 +63303,9 @@
   "url": "https://www.youtube.com/watch?v=sjLK-uc_axg",
   "thumb_url": "https://i.ytimg.com/vi/sjLK-uc_axg/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=sjLK-uc_axg",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3prLDE2iQ0xy_LMFd1rFcptvygYggACBhprGypLYFV3ZVTAtLsuqQEAAwIAA20AAz0E",
+  "tg_message_id": 2938,
   "created": 1797569359946
  },
  {
@@ -63261,9 +63317,9 @@
   "url": "https://www.youtube.com/watch?v=IZtqdNmLPbM",
   "thumb_url": "https://i.ytimg.com/vi/IZtqdNmLPbM/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=IZtqdNmLPbM",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3trLDE6etpWFUDFJ0t07qtrFNv6lwACBxprGypLYFWiaHGgOMxz1AEAAwIAA20AAz0E",
+  "tg_message_id": 2939,
   "created": 1797569359946
  },
  {
@@ -63275,9 +63331,9 @@
   "url": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
   "thumb_url": "https://i.ytimg.com/vi/5wUzpKCAD6k/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC3xrLDE-5izSBj7ZO74M7qi_PSMk2gACCBprGypLYFVi_U2gk75MaAEAAwIAA20AAz0E",
+  "tg_message_id": 2940,
   "created": 1797569359946
  },
  {
@@ -63289,9 +63345,9 @@
   "url": "https://www.youtube.com/watch?v=AM2_Jt1YIVo",
   "thumb_url": "https://i.ytimg.com/vi/AM2_Jt1YIVo/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=AM2_Jt1YIVo",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACC31rLDFCu262313uh76msNcsJwABREQAAgkaaxsqS2BV0BQYKeHcGk4BAAMCAANtAAM9BA",
+  "tg_message_id": 2941,
   "created": 1797569359946
  },
  {
