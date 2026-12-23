@@ -1,5 +1,34 @@
 [
  {
+  "id": "web_afa876f0509eeead",
+  "type": "website",
+  "title": "Cincinnati Nature Center | Hike. Discover. Play.",
+  "keywords": "প্রকৃতি nature green পাহাড় নদী website ওয়েবসাইট cincinnati nature center | hike. discover. play.",
+  "category": "প্রকৃতি",
+  "url": "https://www.cincynature.org/",
+  "thumb_url": "",
+  "source_url": "https://www.cincynature.org/",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798045291873
+ },
+ {
+  "id": "song_6850114916",
+  "type": "song",
+  "title": "Tor Majhete Shanti Amar | তোর মাঝেতে শান্তি আমার | Nowshin Adiba & Sabbir Zaman | new bangla song | — SURBINDU MUSIC",
+  "keywords": "গান song music বাংলাদেশ Bangladesh Dhaka ঢাকা surbindu music tor majhete shanti amar | তোর মাঝেতে শান্তি আমার | nowshin adiba & sabbir zaman | new bangla song |",
+  "category": "গান",
+  "url": "https://music.apple.com/us/album/tor-majhete-shanti-amar-%E0%A6%A4-%E0%A6%B0-%E0%A6%AE-%E0%A6%9D-%E0%A6%A4-%E0%A6%B6-%E0%A6%A8-%E0%A6%A4-%E0%A6%86%E0%A6%AE-%E0%A6%B0-nowshin/6850114705?i=6850114916&uo=4",
+  "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/6a/29/146a29e2-18ee-a358-7785-25a69bad9ac3/artwork.jpg/400x400bb.jpg",
+  "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3d/67/d9/3d67d939-284c-9468-183b-650e22812d23/mzaf_761186194671797621.plus.aac.p.m4a",
+  "source_url": "https://music.apple.com/us/album/tor-majhete-shanti-amar-%E0%A6%A4-%E0%A6%B0-%E0%A6%AE-%E0%A6%9D-%E0%A6%A4-%E0%A6%B6-%E0%A6%A8-%E0%A6%A4-%E0%A6%86%E0%A6%AE-%E0%A6%B0-nowshin/6850114705?i=6850114916&uo=4",
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBhhrK_5tEKEPj1M8rKhfeveo4IyiDwAChRRrGypLYFWQoAABBZ9HgokBAAMCAAN4AAM9BA",
+  "tg_message_id": 1560,
+  "created": 1798045228149
+ },
+ {
   "id": "web_a69d340a659fb726",
   "type": "website",
   "title": "10 things I wish I knew before hiking the Annapurna Circuit",
@@ -37195,9 +37224,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/c983a58b-547f-4f77-b18f-b03a6f3487df/thumb/",
   "source_url": "https://www.flickr.com/photos/27066194@N00/3921482664",
   "license": "by-nc-nd 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBhlrK_7Xve3Hs28PfQJIArIyVS98LAACiBRrGypLYFUlaM7SpCKAqgEAAwIAA3kAAz0E",
+  "tg_message_id": 1561,
   "created": 1797634900666
  },
  {
@@ -37210,9 +37239,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/bf3ef685-77a4-4386-977f-5d3166307e04/thumb/",
   "source_url": "https://www.flickr.com/photos/41304517@N00/6278296722",
   "license": "by-nc-sa 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBhprK_7ccUlLWCuZ2ebGYPSSI1kalQACiRRrGypLYFXMFQqQoxjhSgEAAwIAA3kAAz0E",
+  "tg_message_id": 1562,
   "created": 1797634900666
  },
  {
@@ -37225,9 +37254,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/bd6afb80-0e84-42ef-bf98-c4dada56262f/thumb/",
   "source_url": "https://www.flickr.com/photos/39877441@N05/50702133883",
   "license": "by-nc-nd 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBhtrK_7g7z3DjVsa_C4a6Hu60r4meAACihRrGypLYFX_UtbJb5tJUQEAAwIAA3kAAz0E",
+  "tg_message_id": 1563,
   "created": 1797634900666
  },
  {
@@ -37240,9 +37269,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/a9342f11-1c77-4723-b9ab-350bef50e95d/thumb/",
   "source_url": "https://www.flickr.com/photos/50693818@N08/5735021613",
   "license": "by 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBhxrK_7l_XLiZuMYXgs0zEvjNfpL8QACixRrGypLYFVLbIhO3_5hCQEAAwIAA3kAAz0E",
+  "tg_message_id": 1564,
   "created": 1797634900666
  },
  {
@@ -37255,9 +37284,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/3021342a-4e85-428f-88e8-e292b4b4cb9a/thumb/",
   "source_url": "https://www.flickr.com/photos/26082152@N08/24531548397",
   "license": "by-nc-nd 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBh1rK_7pGm1I10qiYF_vnx_VcGZlpQACjBRrGypLYFX1gJ9_PXM40QEAAwIAA3kAAz0E",
+  "tg_message_id": 1565,
   "created": 1797634900666
  },
  {
@@ -37409,9 +37438,9 @@
   "url": "https://www.youtube.com/watch?v=CsGJITL176I",
   "thumb_url": "https://i.ytimg.com/vi/CsGJITL176I/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=CsGJITL176I",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBh5rK_7tfbOcnofbq5ErwBe4ybk8vwACjRRrGypLYFUf8DqnULgs7QEAAwIAA3gAAz0E",
+  "tg_message_id": 1566,
   "created": 1797634602135
  },
  {
@@ -37423,9 +37452,9 @@
   "url": "https://www.youtube.com/watch?v=-aM_PjO61PY",
   "thumb_url": "https://i.ytimg.com/vi/-aM_PjO61PY/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=-aM_PjO61PY",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBh9rK_7y4AFuIPmLG4pTn1q8rIeN9QACjhRrGypLYFWTqCMaFuhPKAEAAwIAA20AAz0E",
+  "tg_message_id": 1567,
   "created": 1797634601459
  },
  {
@@ -37437,9 +37466,9 @@
   "url": "https://www.youtube.com/watch?v=blScLWNLRpc",
   "thumb_url": "https://i.ytimg.com/vi/blScLWNLRpc/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=blScLWNLRpc",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBiBrK_72jqKIJBttdD1QAVKRfgE0gQACjxRrGypLYFU_Du-eaAABcoABAAMCAANtAAM9BA",
+  "tg_message_id": 1568,
   "created": 1797634600955
  },
  {
@@ -37452,9 +37481,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/7c3fed4a-7249-4262-aa6a-94199e795b7b/thumb/",
   "source_url": "https://www.flickr.com/photos/8605011@N02/3969851185",
   "license": "by-sa 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBiFrK_77MshgqKrhSMFKoC9xEaQrkQACkBRrGypLYFU2S_txp592lQEAAwIAA3kAAz0E",
+  "tg_message_id": 1569,
   "created": 1797634600293
  },
  {
@@ -37467,9 +37496,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/bad2d54a-af88-473e-b580-21c915d71449/thumb/",
   "source_url": "https://www.flickr.com/photos/8605011@N02/3793820062",
   "license": "by-sa 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBiJrK_7_2pkoO90Z3pKLOCj1vwGSnwACkRRrGypLYFX3zQeE0iH03AEAAwIAA3kAAz0E",
+  "tg_message_id": 1570,
   "created": 1797634600290
  },
  {
@@ -37482,9 +37511,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/d7ca2ee4-e04e-4c2d-b786-5fbce8e18ad2/thumb/",
   "source_url": "https://www.flickr.com/photos/7179900@N05/2902804009",
   "license": "by-nc 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBiNrK_8Eyr3vuvruK405ZOsmFAS1uQACkhRrGypLYFUs8OPdQckWEAEAAwIAA3kAAz0E",
+  "tg_message_id": 1571,
   "created": 1797634600290
  },
  {
@@ -37497,9 +37526,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/d232b61e-7bb4-44df-9ce7-54be588b8b22/thumb/",
   "source_url": "https://www.flickr.com/photos/7179900@N05/2903642482",
   "license": "by-nc 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBiRrK_8J0sXmzwnA-8nFuUr3OJSLLgACkxRrGypLYFUw-V7WSokrrQEAAwIAA3kAAz0E",
+  "tg_message_id": 1572,
   "created": 1797634600290
  },
  {
@@ -37527,9 +37556,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/24002776-64bf-4f3a-9b2b-1d82caae92bd/thumb/",
   "source_url": "https://www.flickr.com/photos/49539505@N04/4758181321",
   "license": "by-sa 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBiVrK_8QJhAtpasabwABjZBLqPmCSsEAApQUaxsqS2BVLHJXEa4OQtoBAAMCAAN5AAM9BA",
+  "tg_message_id": 1573,
   "created": 1797634600290
  },
  {
@@ -37542,9 +37571,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/c0060ded-80fc-46ec-ae1c-a3a56510bade/thumb/",
   "source_url": "https://www.flickr.com/photos/7179900@N05/2902801119",
   "license": "by-nc 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBiZrK_8VQ3v4rmRNSaVcXm7SKmfJrQAClRRrGypLYFUveXZr2mvyrAEAAwIAA3kAAz0E",
+  "tg_message_id": 1574,
   "created": 1797634600290
  },
  {
@@ -37557,9 +37586,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/b59a03ee-81ad-4487-8b2f-541506f262f1/thumb/",
   "source_url": "https://www.flickr.com/photos/7179900@N05/2903638314",
   "license": "by-nc 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBidrK_8ZLtqSOuBkzR_RXG9vkFtwewAClhRrGypLYFWUyrso9-A9zAEAAwIAA3kAAz0E",
+  "tg_message_id": 1575,
   "created": 1797634600290
  },
  {
@@ -37572,9 +37601,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/98d3fabc-5b8b-4bc3-b467-2c3f7b248d91/thumb/",
   "source_url": "https://www.flickr.com/photos/8605011@N02/4558392834",
   "license": "by-sa 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBihrK_8eQ5lrlSxb8r6-qJdZlpglgAAClxRrGypLYFUNHOvjCLrhTgEAAwIAA3gAAz0E",
+  "tg_message_id": 1576,
   "created": 1797634600290
  },
  {
@@ -37587,9 +37616,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/922a149e-39ab-4a3a-86dc-32d9f6c8c670/thumb/",
   "source_url": "https://www.flickr.com/photos/34580986@N03/4352767630",
   "license": "by-nc 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBilrK_8iBOZXJ_IObcyUGaDZ1MylpgACmBRrGypLYFWMlN7p16TfCQEAAwIAA3kAAz0E",
+  "tg_message_id": 1577,
   "created": 1797634600290
  },
  {
@@ -37601,9 +37630,9 @@
   "url": "https://www.youtube.com/watch?v=s99PG_KpN_M",
   "thumb_url": "https://i.ytimg.com/vi/s99PG_KpN_M/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=s99PG_KpN_M",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBiprK_8mwwVXQS7lbAm4t5qyFuooMQACmRRrGypLYFUN1rrfAZLWxAEAAwIAA3gAAz0E",
+  "tg_message_id": 1578,
   "created": 1797634302055
  },
  {
@@ -37615,9 +37644,9 @@
   "url": "https://www.youtube.com/watch?v=GdeCxgNp11o",
   "thumb_url": "https://i.ytimg.com/vi/GdeCxgNp11o/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=GdeCxgNp11o",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBitrK_8ryIjsedJVmXlguAS676N-CwACmhRrGypLYFUT0cA0NFM3RAEAAwIAA3gAAz0E",
+  "tg_message_id": 1579,
   "created": 1797634301510
  },
  {
@@ -37629,9 +37658,9 @@
   "url": "https://www.youtube.com/watch?v=QOOkS0E9whU",
   "thumb_url": "https://i.ytimg.com/vi/QOOkS0E9whU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=QOOkS0E9whU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBixrK_8uDrbi0ONZvr_8_osocMINGwACmxRrGypLYFXXqJD93aq6rgEAAwIAA20AAz0E",
+  "tg_message_id": 1580,
   "created": 1797634301510
  },
  {
@@ -37643,9 +37672,9 @@
   "url": "https://www.youtube.com/watch?v=8AeBwbOYaeA",
   "thumb_url": "https://i.ytimg.com/vi/8AeBwbOYaeA/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=8AeBwbOYaeA",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBi1rK_8zJ1RX5izjfR76Zca7TEbZ2QACnBRrGypLYFVVdB6c-lR61QEAAwIAA20AAz0E",
+  "tg_message_id": 1581,
   "created": 1797634301441
  },
  {
@@ -37657,9 +37686,9 @@
   "url": "https://www.youtube.com/watch?v=FAAvY7ejmpM",
   "thumb_url": "https://i.ytimg.com/vi/FAAvY7ejmpM/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=FAAvY7ejmpM",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBi5rK_83WguKsfjCXjVf9qyQwGEB4gACnRRrGypLYFWR5EbYgunjWgEAAwIAA3gAAz0E",
+  "tg_message_id": 1582,
   "created": 1797634301441
  },
  {
@@ -37671,9 +37700,9 @@
   "url": "https://www.youtube.com/watch?v=fDRNVoFq5XM",
   "thumb_url": "https://i.ytimg.com/vi/fDRNVoFq5XM/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=fDRNVoFq5XM",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBi9rK_875aGqWZQwMjHK9X-6Abu4GAACnhRrGypLYFVeDBPN_HXBiwEAAwIAA3gAAz0E",
+  "tg_message_id": 1583,
   "created": 1797634301441
  },
  {
@@ -37701,9 +37730,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/5e2bba2d-4709-414b-9677-8892fdee6a3a/thumb/",
   "source_url": "https://commons.wikimedia.org/w/index.php?curid=30072616",
   "license": "by-sa 3.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjBrK_9GhhOZH6kmKIvPGtWY1Afd3wACnxRrGypLYFXlto-fuLoDxwEAAwIAA3cAAz0E",
+  "tg_message_id": 1584,
   "created": 1797634300854
  },
  {
@@ -37715,9 +37744,9 @@
   "url": "https://www.youtube.com/watch?v=ThlVVKaFSLo",
   "thumb_url": "https://i.ytimg.com/vi/ThlVVKaFSLo/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=ThlVVKaFSLo",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjFrK_9KKPEjgbhYxQfLVPTmdT260gACoBRrGypLYFXPYKtaCBS7uAEAAwIAA20AAz0E",
+  "tg_message_id": 1585,
   "created": 1797634002032
  },
  {
@@ -37743,9 +37772,9 @@
   "url": "https://www.youtube.com/watch?v=nMu3R50uwng",
   "thumb_url": "https://i.ytimg.com/vi/nMu3R50uwng/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=nMu3R50uwng",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjJrK_9SIn5dMbTFuewOJQAB60X_L2sAAqEUaxsqS2BVvrSdpij5XwkBAAMCAANtAAM9BA",
+  "tg_message_id": 1586,
   "created": 1797634002032
  },
  {
@@ -37883,9 +37912,9 @@
   "url": "https://www.youtube.com/watch?v=g98kxxhWKiU",
   "thumb_url": "https://i.ytimg.com/vi/g98kxxhWKiU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=g98kxxhWKiU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjNrK_9WciKQ7SCC0bJ2TMQ7irXoIAACohRrGypLYFUY3q6rww9N1gEAAwIAA20AAz0E",
+  "tg_message_id": 1587,
   "created": 1797633702719
  },
  {
@@ -37897,9 +37926,9 @@
   "url": "https://www.youtube.com/watch?v=P11CF9vaIIM",
   "thumb_url": "https://i.ytimg.com/vi/P11CF9vaIIM/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=P11CF9vaIIM",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjRrK_9aZsyKs4GJ6Sjwkr7h1XLmhwACoxRrGypLYFWOiRQwJFtIEQEAAwIAA20AAz0E",
+  "tg_message_id": 1588,
   "created": 1797633702475
  },
  {
@@ -37911,9 +37940,9 @@
   "url": "https://www.youtube.com/watch?v=7bU4ojt7WGU",
   "thumb_url": "https://i.ytimg.com/vi/7bU4ojt7WGU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=7bU4ojt7WGU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjVrK_9eBknqlHAaLIljz9iw5nbYNgACpBRrGypLYFWp9KHN4knoMgEAAwIAA20AAz0E",
+  "tg_message_id": 1589,
   "created": 1797633702475
  },
  {
@@ -37925,9 +37954,9 @@
   "url": "https://www.youtube.com/watch?v=mUI32qz8PA0",
   "thumb_url": "https://i.ytimg.com/vi/mUI32qz8PA0/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=mUI32qz8PA0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjZrK_9i0PArW9ZRToFf7GPQ6HUg2AACpRRrGypLYFU46Fz3Ih5gYQEAAwIAA20AAz0E",
+  "tg_message_id": 1590,
   "created": 1797633702475
  },
  {
@@ -37939,9 +37968,9 @@
   "url": "https://www.youtube.com/watch?v=RKBgVPN0kSk",
   "thumb_url": "https://i.ytimg.com/vi/RKBgVPN0kSk/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=RKBgVPN0kSk",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjdrK_9mICzxybVkjQwR3tns3PPbGQACphRrGypLYFXWx8Oce2S8ywEAAwIAA20AAz0E",
+  "tg_message_id": 1591,
   "created": 1797633702475
  },
  {
@@ -37953,9 +37982,9 @@
   "url": "https://www.youtube.com/watch?v=7_osKXGiWoM",
   "thumb_url": "https://i.ytimg.com/vi/7_osKXGiWoM/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=7_osKXGiWoM",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjhrK_9qqSVLWO_1acMa4rMxIv-b2QACpxRrGypLYFUTMIyZfr7viQEAAwIAA20AAz0E",
+  "tg_message_id": 1592,
   "created": 1797633702475
  },
  {
@@ -37967,9 +37996,9 @@
   "url": "https://www.youtube.com/watch?v=QIWtN8Eqt04",
   "thumb_url": "https://i.ytimg.com/vi/QIWtN8Eqt04/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=QIWtN8Eqt04",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjlrK_9uEqXNQJBHTPNM1QtOx_FTNAACqBRrGypLYFUnT8HcQcimjAEAAwIAA20AAz0E",
+  "tg_message_id": 1593,
   "created": 1797633402008
  },
  {
@@ -37981,9 +38010,9 @@
   "url": "https://www.youtube.com/watch?v=BecrXTBcDmU",
   "thumb_url": "https://i.ytimg.com/vi/BecrXTBcDmU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=BecrXTBcDmU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjprK_9yOlJJ-cAjkjnRgW2_R4qbsgACqRRrGypLYFUld8G-kgt10gEAAwIAA20AAz0E",
+  "tg_message_id": 1594,
   "created": 1797633401968
  },
  {
@@ -37995,9 +38024,9 @@
   "url": "https://www.youtube.com/watch?v=pDwdKnEwc6s",
   "thumb_url": "https://i.ytimg.com/vi/pDwdKnEwc6s/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=pDwdKnEwc6s",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjtrK_921c5OAo6E9xWrFtCU1jNGnwACqhRrGypLYFVZDwq2dH1quQEAAwIAA3gAAz0E",
+  "tg_message_id": 1595,
   "created": 1797633401247
  },
  {
@@ -38149,9 +38178,9 @@
   "url": "https://www.youtube.com/watch?v=3DgBseYk3Ik",
   "thumb_url": "https://i.ytimg.com/vi/3DgBseYk3Ik/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=3DgBseYk3Ik",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBjxrK_96napWuEd9kGwnzybfm8tSrgACqxRrGypLYFXy7-cV8w5VkgEAAwIAA20AAz0E",
+  "tg_message_id": 1596,
   "created": 1797633102493
  },
  {
@@ -38163,9 +38192,9 @@
   "url": "https://www.youtube.com/watch?v=cSpzgUP2v_A",
   "thumb_url": "https://i.ytimg.com/vi/cSpzgUP2v_A/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=cSpzgUP2v_A",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBj1rK_9--gsCV6ZZ3vC6rjcXl0-g9QACrBRrGypLYFXHaCYbMpArbgEAAwIAA3gAAz0E",
+  "tg_message_id": 1597,
   "created": 1797633102492
  },
  {
@@ -38177,9 +38206,9 @@
   "url": "https://www.youtube.com/watch?v=eImNOjd9jHU",
   "thumb_url": "https://i.ytimg.com/vi/eImNOjd9jHU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=eImNOjd9jHU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBj5rK_-DePK6RLjXgPfC2y8sswpJfQACrRRrGypLYFXF-7gcsCI-dwEAAwIAA20AAz0E",
+  "tg_message_id": 1598,
   "created": 1797633102227
  },
  {
@@ -38191,9 +38220,9 @@
   "url": "https://www.youtube.com/watch?v=eVU0GG5tijU",
   "thumb_url": "https://i.ytimg.com/vi/eVU0GG5tijU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=eVU0GG5tijU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBj9rK_-Hc3gtLHJtZ9GpnghJwxJ91QACrhRrGypLYFX7-fns0d2NcAEAAwIAA20AAz0E",
+  "tg_message_id": 1599,
   "created": 1797632801012
  },
  {
@@ -38219,9 +38248,9 @@
   "url": "https://www.youtube.com/watch?v=UeacElJakIU",
   "thumb_url": "https://i.ytimg.com/vi/UeacElJakIU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=UeacElJakIU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBkBrK_-Lpv_rnf659QcrlXb_V_sMUQACrxRrGypLYFWahY7LDF20cAEAAwIAA20AAz0E",
+  "tg_message_id": 1600,
   "created": 1797632502217
  },
  {
@@ -38233,9 +38262,9 @@
   "url": "https://www.youtube.com/watch?v=z_FuSA88Dog",
   "thumb_url": "https://i.ytimg.com/vi/z_FuSA88Dog/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=z_FuSA88Dog",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBkFrK_-PBTg_7My7NG83RVxAlqXuAwACsBRrGypLYFV47BdmVSEfnwEAAwIAA20AAz0E",
+  "tg_message_id": 1601,
   "created": 1797632501481
  },
  {
@@ -38401,9 +38430,9 @@
   "url": "https://www.youtube.com/watch?v=k-zWMeysTOo",
   "thumb_url": "https://i.ytimg.com/vi/k-zWMeysTOo/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=k-zWMeysTOo",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBkJrK_-TGDudQuMhnMhHkH4NmP9mPQACsRRrGypLYFVdQXAihA6MCQEAAwIAA20AAz0E",
+  "tg_message_id": 1602,
   "created": 1797632202651
  },
  {
@@ -38415,9 +38444,9 @@
   "url": "https://www.youtube.com/watch?v=gFahxlGzd9Q",
   "thumb_url": "https://i.ytimg.com/vi/gFahxlGzd9Q/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=gFahxlGzd9Q",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBkNrK_-XHpTD8eUhAo-3ny7WPvsqTAACshRrGypLYFWDsTcssW6aJQEAAwIAA20AAz0E",
+  "tg_message_id": 1603,
   "created": 1797632202651
  },
  {
@@ -38513,9 +38542,9 @@
   "url": "https://www.youtube.com/watch?v=myiL5i1XM5Q",
   "thumb_url": "https://i.ytimg.com/vi/myiL5i1XM5Q/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=myiL5i1XM5Q",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBkRrK_-brwWWgKX_o7hyzy7i49qV2QACsxRrGypLYFUCpZn5w6yO9gEAAwIAA20AAz0E",
+  "tg_message_id": 1604,
   "created": 1797631901811
  },
  {
@@ -38528,9 +38557,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/a4e27f65-1c47-4d9b-b93f-f6c9a8599144/thumb/",
   "source_url": "https://www.rawpixel.com/image/6028991/photo-image-face-texture-public-domain",
   "license": "cc0 1.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBkVrK_-hwJKMfYqH9TMPzSTcfWibNAACtBRrGypLYFUUaJjIebvZaQEAAwIAA3kAAz0E",
+  "tg_message_id": 1605,
   "created": 1797631901145
  },
  {
@@ -38543,9 +38572,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/70d5f38d-a4dc-46dd-ad82-3d51e038c073/thumb/",
   "source_url": "https://www.rawpixel.com/image/6033242/photo-image-background-public-domain-nature",
   "license": "cc0 1.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBkZrK_-nk1OkRyzqa3vWVJH1Nl9gaQACtRRrGypLYFXVUOxouQpTWQEAAwIAA3kAAz0E",
+  "tg_message_id": 1606,
   "created": 1797631901145
  },
  {
@@ -38557,9 +38586,9 @@
   "url": "https://www.youtube.com/watch?v=Mu-opit-jnU",
   "thumb_url": "https://i.ytimg.com/vi/Mu-opit-jnU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=Mu-opit-jnU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBkdrK_-sqo5sV7A1iTHvzkktNovkdgACthRrGypLYFWtPOT_d8y84gEAAwIAA3gAAz0E",
+  "tg_message_id": 1607,
   "created": 1797631900950
  },
  {
@@ -38571,9 +38600,9 @@
   "url": "https://www.youtube.com/watch?v=Fp5NOTJ7yLg",
   "thumb_url": "https://i.ytimg.com/vi/Fp5NOTJ7yLg/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=Fp5NOTJ7yLg",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBkhrK_-wDp6SgiZConPEI5zqLMKm3wACtxRrGypLYFVllsLXQSF5rQEAAwIAA3gAAz0E",
+  "tg_message_id": 1608,
   "created": 1797631900950
  },
  {
@@ -38586,9 +38615,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/8d69f7c6-d3f1-4134-9452-d1c6cc2ec2fb/thumb/",
   "source_url": "https://www.flickr.com/photos/42438955@N05/6301337631",
   "license": "by-sa 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBklrK_-0tVxh04JBzVtXNAn9OStNwgACuBRrGypLYFVZuK8LfCGa5wEAAwIAA3kAAz0E",
+  "tg_message_id": 1609,
   "created": 1797631900935
  },
  {
@@ -38601,9 +38630,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/44d35be7-7d95-44ab-b7f5-013bd62b5a11/thumb/",
   "source_url": "https://www.flickr.com/photos/24838639@N00/5323593430",
   "license": "by-nc-sa 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBkprK_-5Bfs6wm4R1CsUabjB7JgNeAACuRRrGypLYFWOyI9hu0Nn-wEAAwIAA3kAAz0E",
+  "tg_message_id": 1610,
   "created": 1797631900935
  },
  {
@@ -38616,9 +38645,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/a78b373a-1e0a-49ee-b186-92c195c6b2a0/thumb/",
   "source_url": "https://www.flickr.com/photos/45532942@N08/6521972935",
   "license": "by 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBktrK_-98bs2CHP9ztkrl6z0vDv4SAACuhRrGypLYFUmL7v9E8KSPAEAAwIAA3kAAz0E",
+  "tg_message_id": 1611,
   "created": 1797631900935
  },
  {
@@ -38631,9 +38660,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/2d329d65-14c9-4532-8c17-93bc96ba67ff/thumb/",
   "source_url": "https://www.flickr.com/photos/19146709@N00/5448482797",
   "license": "by-nc-nd 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBkxrK__CgJ7SvEWeujQkB890AAFsSbsAArsUaxsqS2BV9zevCEdVIxoBAAMCAAN5AAM9BA",
+  "tg_message_id": 1612,
   "created": 1797631900935
  },
  {
@@ -38646,9 +38675,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/e2cfdafa-40ea-414e-9b86-d647de3946b9/thumb/",
   "source_url": "https://www.flickr.com/photos/32834977@N03/5336244845",
   "license": "by-sa 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBk1rK__G-CAMtIm7WWs-LNWV3sNuswACvBRrGypLYFWUIpYbS0nllgEAAwIAA3kAAz0E",
+  "tg_message_id": 1613,
   "created": 1797631900935
  },
  {
@@ -38661,9 +38690,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/c3b5ea30-df89-4c92-8dff-5a779fd6bc69/thumb/",
   "source_url": "https://www.flickr.com/photos/56698634@N00/27236609489",
   "license": "by-sa 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBk5rK__L45AnX53yEat0njpq2BjnbQACvRRrGypLYFVdit_uqul3fQEAAwIAA3kAAz0E",
+  "tg_message_id": 1614,
   "created": 1797631900935
  },
  {
@@ -38676,9 +38705,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/bc3ba45c-d467-48cd-a7e4-edf4954de5ef/thumb/",
   "source_url": "https://www.flickr.com/photos/58538810@N03/15627056926",
   "license": "by-nc-nd 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBk9rK__P0Nf-h24AAbVV888KQBayAbEAAr4UaxsqS2BVMeEqZssyD60BAAMCAAN5AAM9BA",
+  "tg_message_id": 1615,
   "created": 1797631900935
  },
  {
@@ -38691,9 +38720,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/22067403-9da7-4500-8511-57850d6a63cc/thumb/",
   "source_url": "https://www.flickr.com/photos/58538810@N03/15464618558",
   "license": "by-nc-nd 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBlBrK__Uezedjp5U1m3daVBLEDWOAgACvxRrGypLYFX92UpNU45REgEAAwIAA3kAAz0E",
+  "tg_message_id": 1616,
   "created": 1797631900935
  },
  {
@@ -38706,9 +38735,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/505e643b-6e9d-4db7-bdf1-4734f109d0d1/thumb/",
   "source_url": "https://www.flickr.com/photos/45532942@N08/15459420654",
   "license": "by 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBlFrK__ZtBZ5u7DdwO5R68-DpS4cUAACwBRrGypLYFXz03Pmbv6mGQEAAwIAA3kAAz0E",
+  "tg_message_id": 1617,
   "created": 1797631900935
  },
  {
@@ -38721,9 +38750,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/a4f2040e-2a93-4c6a-8b18-38f31cc62268/thumb/",
   "source_url": "https://www.flickr.com/photos/45532942@N08/15462064873",
   "license": "by 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBlJrK__d-VKr9kA3s-R0ORXvQSF_dwACwRRrGypLYFXQyCAmPL8NIwEAAwIAA3kAAz0E",
+  "tg_message_id": 1618,
   "created": 1797631900935
  },
  {
@@ -38736,9 +38765,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/c824ebe9-47e3-4638-b8f1-0a01916cd50d/thumb/",
   "source_url": "https://www.flickr.com/photos/70125105@N06/26083422464",
   "license": "pdm 1.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBlNrK__iVoNAr0NCk1nY_gEboXDeTQACwhRrGypLYFVJy0MHNRSA1AEAAwIAA3kAAz0E",
+  "tg_message_id": 1619,
   "created": 1797631900935
  },
  {
@@ -38751,9 +38780,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/b2456867-d95c-4c5e-a126-75aea902545b/thumb/",
   "source_url": "https://www.flickr.com/photos/51035655711@N01/10452535234",
   "license": "by-nc-sa 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBlRrK__mbmpUzh1DPhVzoyR6hGz5fAACwxRrGypLYFW6y8h6erMQRAEAAwIAA3gAAz0E",
+  "tg_message_id": 1620,
   "created": 1797631900935
  },
  {
@@ -38766,9 +38795,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/436759af-2e3a-4bfb-bd9a-a15304e9faf1/thumb/",
   "source_url": "https://www.flickr.com/photos/58538810@N03/15464798637",
   "license": "by-nc-nd 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBlVrK__rB8nVY9C9XOWtC0PoWZ3DHwACxBRrGypLYFXbJEMqfUvZiwEAAwIAA3kAAz0E",
+  "tg_message_id": 1621,
   "created": 1797631900934
  },
  {
@@ -38781,9 +38810,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/f830a67f-5521-41cf-83ad-95f7ad5dc4d4/thumb/",
   "source_url": "https://www.flickr.com/photos/49648565@N07/4611549326",
   "license": "by-nc-sa 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBlZrK__vNmli6JBnDQ2Uxt0QGfw9BQACxRRrGypLYFVwttTS6my2GAEAAwIAA3kAAz0E",
+  "tg_message_id": 1622,
   "created": 1797631900934
  },
  {
@@ -38796,9 +38825,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/0661ba32-c566-43c1-9c87-6924eb931989/thumb/",
   "source_url": "https://www.flickr.com/photos/42452208@N06/11183563864",
   "license": "by-nc-nd 2.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACBldrK__0VN0_XvpLcwkSwkAnFvwaDAACxhRrGypLYFUKAAFdJcrAqKsBAAMCAAN5AAM9BA",
+  "tg_message_id": 1623,
   "created": 1797631900934
  },
  {
