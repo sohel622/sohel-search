@@ -23,10 +23,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CATALOG = os.path.join(HERE, "catalog.json")
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
                     "Chrome/120 Safari/537.36"}
-MAX_POSTS = 30          # Telegram posts per round: 1 every ~10s
+MAX_POSTS = 100         # Telegram posts per round (Sohel asked 100; paced 1 per 3s = Telegram channel limit)
 FETCH_PER_TYPE = 80     # candidates fetched per type per run (Sohel asked 80)
 ADD_PER_TYPE = 30       # max NEW catalog items per type per run
-PAUSE = 10              # seconds between Telegram uploads (Sohel: 1 post every 10s)
+PAUSE = 3               # seconds between Telegram uploads: 20/min, Telegram per-channel limit
 
 # (image query, song term, video query, website query, keywords, category)
 TOPICS = [
