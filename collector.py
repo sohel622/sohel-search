@@ -23,10 +23,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CATALOG = os.path.join(HERE, "catalog.json")
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
                     "Chrome/120 Safari/537.36"}
-MAX_POSTS = 20          # Telegram channel posts per run, flood-safe hard cap
+MAX_POSTS = 30          # Telegram posts per round: 1 every ~10s
 FETCH_PER_TYPE = 80     # candidates fetched per type per run (Sohel asked 80)
 ADD_PER_TYPE = 30       # max NEW catalog items per type per run
-PAUSE = 1.5             # seconds between Telegram uploads
+PAUSE = 10              # seconds between Telegram uploads (Sohel: 1 post every 10s)
 
 # (image query, song term, video query, website query, keywords, category)
 TOPICS = [
@@ -68,6 +68,9 @@ TOPICS = [
      "Dhaka city", "শহর city Dhaka রাত", "শহর"),
     ("ocean beach", "sea song", "Cox's Bazar travel",
      "best beaches", "সমুদ্র ocean beach সৈকত", "সমুদ্র"),
+    ("West Bengal government scheme", "Bangla folk song", "Annapurna Bhandar status check",
+     "annapurna bhandar status check myscheme india government",
+     "অন্নপূর্ণা ভাণ্ডার annapurna bhandar সরকারি প্রকল্প government scheme india", "Government"),
     ("space stars", "space song", "space documentary",
      "space news", "মহাকাশ space stars তারা", "মহাকাশ"),
 ]
