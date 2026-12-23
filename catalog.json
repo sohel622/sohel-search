@@ -614,9 +614,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/bb631215-2808-4e1a-9d4e-fa7120bf43b4/thumb/",
   "source_url": "https://commons.wikimedia.org/w/index.php?curid=11194876",
   "license": "by-sa 3.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAZ5rK-U5FmkWfQL0HkW8B5RBT-TZCAACLh1rG29qYVUaSmwUbuAcKQEAAwIAA3kAAz0E",
+  "tg_message_id": 414,
   "created": 1798038413935
  },
  {
@@ -629,9 +629,9 @@
   "thumb_url": "https://api.openverse.org/v1/images/5cc97d64-1988-4684-8bab-5ea452cd8e30/thumb/",
   "source_url": "https://commons.wikimedia.org/w/index.php?curid=11666413",
   "license": "by-sa 3.0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAZ9rK-U9sLOyQDh_E0i4JTP2EHsXNwACLx1rG29qYVUlgwXR-T9nnQEAAwIAA3cAAz0E",
+  "tg_message_id": 415,
   "created": 1798038413935
  },
  {
@@ -7565,9 +7565,9 @@
   "url": "https://www.youtube.com/watch?v=Ii9YGwtItaE",
   "thumb_url": "https://i.ytimg.com/vi/Ii9YGwtItaE/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=Ii9YGwtItaE",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAaBrK-VpKn536LNiGPXOPQga6enunAACMR1rG29qYVVZEIMcDTqSRQEAAwIAA20AAz0E",
+  "tg_message_id": 416,
   "created": 1797966697626
  },
  {
@@ -7579,9 +7579,9 @@
   "url": "https://www.youtube.com/watch?v=4Htyv5c_D9o",
   "thumb_url": "https://i.ytimg.com/vi/4Htyv5c_D9o/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=4Htyv5c_D9o",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAaFrK-Vt1teUiMc6rIk0NxhTIFXdFgACMh1rG29qYVW5fHdYSgysOwEAAwIAA20AAz0E",
+  "tg_message_id": 417,
   "created": 1797966697554
  },
  {
@@ -7593,9 +7593,9 @@
   "url": "https://www.youtube.com/watch?v=ru2wSaNW5AM",
   "thumb_url": "https://i.ytimg.com/vi/ru2wSaNW5AM/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=ru2wSaNW5AM",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAaJrK-Vx0WI6wtHnTj9ql_Bf82FmUQACMx1rG29qYVUIYIkC5OPCrgEAAwIAA20AAz0E",
+  "tg_message_id": 418,
   "created": 1797966696566
  },
  {
@@ -7607,9 +7607,9 @@
   "url": "https://www.youtube.com/watch?v=gOQgGF6g7rA",
   "thumb_url": "https://i.ytimg.com/vi/gOQgGF6g7rA/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=gOQgGF6g7rA",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAaNrK-V1rdeyMjWpGEqa926BW6zGHAACNB1rG29qYVUDRAPVh4qS6AEAAwIAA20AAz0E",
+  "tg_message_id": 419,
   "created": 1797966696566
  },
  {
@@ -7621,9 +7621,9 @@
   "url": "https://www.youtube.com/watch?v=wJ_cdb930d8",
   "thumb_url": "https://i.ytimg.com/vi/wJ_cdb930d8/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=wJ_cdb930d8",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAaRrK-V5l0w4CQ12pOj7wWK77tb5lQACNR1rG29qYVVtxM0gYV2H1AEAAwIAA20AAz0E",
+  "tg_message_id": 420,
   "created": 1797966096924
  },
  {
@@ -7635,9 +7635,9 @@
   "url": "https://www.youtube.com/watch?v=Y_0TGIbD9ZQ",
   "thumb_url": "https://i.ytimg.com/vi/Y_0TGIbD9ZQ/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=Y_0TGIbD9ZQ",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAaVrK-V9WpjjtfUofoOy_IQrnVTIVAACNh1rG29qYVXDQP3nbCcwbQEAAwIAA20AAz0E",
+  "tg_message_id": 421,
   "created": 1797965496185
  },
  {
@@ -7663,9 +7663,9 @@
   "url": "https://www.youtube.com/watch?v=fddwVmPjMzE",
   "thumb_url": "https://i.ytimg.com/vi/fddwVmPjMzE/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=fddwVmPjMzE",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAaZrK-WBMNB_eze7n4RJoQv_rjuJ4AACNx1rG29qYVV8HJ5oMdMuKQEAAwIAA3gAAz0E",
+  "tg_message_id": 422,
   "created": 1797964596859
  },
  {
@@ -7677,9 +7677,9 @@
   "url": "https://www.youtube.com/watch?v=rDhfVMhhOJI",
   "thumb_url": "https://i.ytimg.com/vi/rDhfVMhhOJI/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=rDhfVMhhOJI",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAadrK-WGfEsk-T7jy5_lsotES-b8ZwACOB1rG29qYVXy78A6uM6q8QEAAwIAA20AAz0E",
+  "tg_message_id": 423,
   "created": 1797964596859
  },
  {
@@ -7691,9 +7691,9 @@
   "url": "https://www.youtube.com/watch?v=ldntzCmnW5o",
   "thumb_url": "https://i.ytimg.com/vi/ldntzCmnW5o/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=ldntzCmnW5o",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAahrK-WKJWi6Ic5bGKHgpyOyRuvGMQACOR1rG29qYVVhS3pGXtdA9AEAAwIAA3gAAz0E",
+  "tg_message_id": 424,
   "created": 1797964596859
  },
  {
@@ -7705,9 +7705,9 @@
   "url": "https://www.youtube.com/watch?v=e6zxJ3vMAm8",
   "thumb_url": "https://i.ytimg.com/vi/e6zxJ3vMAm8/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=e6zxJ3vMAm8",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAalrK-WOGlEBSyV6GGJfnsZ8A9Lg1AACOh1rG29qYVX9F_3WIF_bQgEAAwIAA20AAz0E",
+  "tg_message_id": 425,
   "created": 1797964596859
  },
  {
@@ -7719,9 +7719,9 @@
   "url": "https://www.youtube.com/watch?v=zAm8Un7J_J4",
   "thumb_url": "https://i.ytimg.com/vi/zAm8Un7J_J4/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=zAm8Un7J_J4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAaprK-WSvkv5geTtE561ML8IHHDWEwACOx1rG29qYVU6d16VbY4ZiwEAAwIAA3gAAz0E",
+  "tg_message_id": 426,
   "created": 1797964596859
  },
  {
@@ -7733,9 +7733,9 @@
   "url": "https://www.youtube.com/watch?v=HnR5BqH8aIQ",
   "thumb_url": "https://i.ytimg.com/vi/HnR5BqH8aIQ/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=HnR5BqH8aIQ",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAatrK-WWdaFPLAKr7zWd5qGhSE5sQgACPB1rG29qYVX5thiMIucpdAEAAwIAA3gAAz0E",
+  "tg_message_id": 427,
   "created": 1797964596859
  },
  {
@@ -7747,9 +7747,9 @@
   "url": "https://www.youtube.com/watch?v=9TzS9n5pd9M",
   "thumb_url": "https://i.ytimg.com/vi/9TzS9n5pd9M/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=9TzS9n5pd9M",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAaxrK-WajFPHaanrGiux_Y1mRflmeAACPR1rG29qYVUp5t3SNeAiiQEAAwIAA3gAAz0E",
+  "tg_message_id": 428,
   "created": 1797964596859
  },
  {
@@ -7761,9 +7761,9 @@
   "url": "https://www.youtube.com/watch?v=WeCiFVDm3pk",
   "thumb_url": "https://i.ytimg.com/vi/WeCiFVDm3pk/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=WeCiFVDm3pk",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAa1rK-WeeZTxhWLSfyPVrkS1wJSFdQACPh1rG29qYVX2sMSCXBfQUgEAAwIAA20AAz0E",
+  "tg_message_id": 429,
   "created": 1797964596398
  },
  {
@@ -7775,9 +7775,9 @@
   "url": "https://www.youtube.com/watch?v=VCtNg8y71cI",
   "thumb_url": "https://i.ytimg.com/vi/VCtNg8y71cI/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=VCtNg8y71cI",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAa5rK-WjdKvBlmc7BaguukhR2matQQACPx1rG29qYVWC8TevOvxXPAEAAwIAA3gAAz0E",
+  "tg_message_id": 430,
   "created": 1797963996374
  },
  {
@@ -7789,9 +7789,9 @@
   "url": "https://www.youtube.com/watch?v=j-DShJBa-iQ",
   "thumb_url": "https://i.ytimg.com/vi/j-DShJBa-iQ/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=j-DShJBa-iQ",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAa9rK-WnbetNQvC0o4yY6C9xdV9duQACQB1rG29qYVVmxcIVi1pHlgEAAwIAA20AAz0E",
+  "tg_message_id": 431,
   "created": 1797963697123
  },
  {
@@ -7803,9 +7803,9 @@
   "url": "https://www.youtube.com/watch?v=NSpcR-Z-sf0",
   "thumb_url": "https://i.ytimg.com/vi/NSpcR-Z-sf0/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=NSpcR-Z-sf0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbBrK-WrM3vGMRMd7_BCKCOHp-ZoeQACQR1rG29qYVX5-UB9qG4DZQEAAwIAA20AAz0E",
+  "tg_message_id": 432,
   "created": 1797963696279
  },
  {
@@ -7818,9 +7818,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/18/74/301874bf-f278-3aaa-75c8-6a199c654095/5032698667321.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/d3/12/6fd31211-f720-358a-5beb-b3aa57e29ba7/mzaf_3289304247078921779.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/time-in-a-bottle/1674575643?i=1674575651&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbFrK-WvnVrlI_4MjaGivnVUvBRCfgACQh1rG29qYVVuBT0givAvsQEAAwIAA3gAAz0E",
+  "tg_message_id": 433,
   "created": 1797963695645
  },
  {
@@ -7833,9 +7833,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b4/0c/98/mzi.vhowcacb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/c4/72/d5c472a3-2cea-e2fd-a94a-5a9290667075/mzaf_15343141215451287660.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/iris/267536485?i=267537169&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbJrK-Wz_uTgfy5h4MX1ppcaRG8NPgACQx1rG29qYVWczznCzmZlYAEAAwIAA3gAAz0E",
+  "tg_message_id": 434,
   "created": 1797963695645
  },
  {
@@ -7848,9 +7848,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/15/42/e1154273-8ecd-5702-e6e6-597f28001681/25UMGIM82363.rgb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/e7/5e/d8e75ee4-b429-2425-f1b3-e8a5c2d4b204/mzaf_2625132553354081486.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/your-idol/1820264137?i=1820264156&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbNrK-W36DcffAajX1z7YIAogtgW-QACRB1rG29qYVWm0Vv25QuGnAEAAwIAA3gAAz0E",
+  "tg_message_id": 435,
   "created": 1797963695645
  },
  {
@@ -7863,9 +7863,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/c8/f8/5cc8f804-a9d6-7a11-57f6-840e1e2c9419/884977322910.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/00/9c/f8009ce1-c649-b84f-e091-53172b83ef91/mzaf_3024731672455939718.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/iktara/327458432?i=327458459&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbRrK-W7a1oKFRcDTm4nSDq0S2lXiQACRR1rG29qYVWZFJGsW9aqtQEAAwIAA3gAAz0E",
+  "tg_message_id": 436,
   "created": 1797963695645
  },
  {
@@ -7878,9 +7878,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0c/f0/42/0cf042ce-94bf-0e40-1691-2aef999a5dbc/8902894697309_cover.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/b3/a1/80b3a1f4-ef63-5cb3-a7be-d99569ebaff5/mzaf_4012032261111955588.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/chammak-challo/1123224919?i=1123225125&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbVrK-XAIlfgwUPc_-d1S4TnKm2sNwACRh1rG29qYVUJ3rXvX8swcQEAAwIAA3gAAz0E",
+  "tg_message_id": 437,
   "created": 1797963695645
  },
  {
@@ -7892,9 +7892,9 @@
   "url": "https://www.youtube.com/watch?v=oWiOJiYtyFU",
   "thumb_url": "https://i.ytimg.com/vi/oWiOJiYtyFU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=oWiOJiYtyFU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbZrK-XEqpvPxig2DLyQCH3T0cKSoQACRx1rG29qYVU7QnjZd9cGSgEAAwIAA20AAz0E",
+  "tg_message_id": 438,
   "created": 1797963397104
  },
  {
@@ -7907,9 +7907,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8f/60/92/8f6092a6-8efb-c71b-20d1-81da6be2a716/13UABIM57670.rgb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/bf/e6/5ebfe6d2-5cce-c801-11cf-5e885a6a2adf/mzaf_7332504426986884692.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/need-you-now/721253248?i=721253705&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbdrK-XIoDigzHoTyD9yMQ8yot_G2QACSB1rG29qYVW7B9COLYw3VgEAAwIAA3gAAz0E",
+  "tg_message_id": 439,
   "created": 1797963097652
  },
  {
@@ -7921,9 +7921,9 @@
   "url": "https://www.youtube.com/watch?v=WjCPwKfbRnY",
   "thumb_url": "https://i.ytimg.com/vi/WjCPwKfbRnY/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=WjCPwKfbRnY",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbhrK-XMEMz1_oNuThxwqlP4eyWOsgACSR1rG29qYVW9ShBSSRRibQEAAwIAA20AAz0E",
+  "tg_message_id": 440,
   "created": 1797963096158
  },
  {
@@ -7935,9 +7935,9 @@
   "url": "https://www.youtube.com/watch?v=NvVBMzlIJI8",
   "thumb_url": "https://i.ytimg.com/vi/NvVBMzlIJI8/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=NvVBMzlIJI8",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAblrK-XQ2oiBC3bgLyEH5rOcfRpMbwACSh1rG29qYVXGrAWzah569AEAAwIAA20AAz0E",
+  "tg_message_id": 441,
   "created": 1797962496799
  },
  {
@@ -7949,9 +7949,9 @@
   "url": "https://www.youtube.com/watch?v=vX0g5LbZFEw",
   "thumb_url": "https://i.ytimg.com/vi/vX0g5LbZFEw/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=vX0g5LbZFEw",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbprK-XUvhg0CD6xQWndULwNYhFQ6wACSx1rG29qYVVGBNiG5OOV7AEAAwIAA20AAz0E",
+  "tg_message_id": 442,
   "created": 1797962496570
  },
  {
@@ -7963,9 +7963,9 @@
   "url": "https://www.youtube.com/watch?v=asJWyvnWblE",
   "thumb_url": "https://i.ytimg.com/vi/asJWyvnWblE/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=asJWyvnWblE",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbtrK-XYq6lnnYsKKoMbdNYaFJ8QiQACTB1rG29qYVVaF_WMqt3iuwEAAwIAA20AAz0E",
+  "tg_message_id": 443,
   "created": 1797962196769
  },
  {
@@ -7977,9 +7977,9 @@
   "url": "https://www.youtube.com/watch?v=yqVShYU78WE",
   "thumb_url": "https://i.ytimg.com/vi/yqVShYU78WE/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=yqVShYU78WE",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAbxrK-Xd2z31SluFHNLPSCjlCfEIeQACTh1rG29qYVUcONSgbSzA-gEAAwIAA20AAz0E",
+  "tg_message_id": 444,
   "created": 1797962196769
  },
  {
@@ -7991,9 +7991,9 @@
   "url": "https://www.youtube.com/watch?v=Gv-laJMbvCc",
   "thumb_url": "https://i.ytimg.com/vi/Gv-laJMbvCc/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=Gv-laJMbvCc",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAb1rK-Xhdr_yh2xSxLXPYXuDOqHR9gACUB1rG29qYVXp50dsw77MtgEAAwIAA20AAz0E",
+  "tg_message_id": 445,
   "created": 1797962196769
  },
  {
@@ -8005,9 +8005,9 @@
   "url": "https://www.youtube.com/watch?v=KiaANHdci08",
   "thumb_url": "https://i.ytimg.com/vi/KiaANHdci08/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=KiaANHdci08",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAb5rK-XlG5C_vM3xR6PNeJu_p6MGSwACUR1rG29qYVWs3ox5BAz-YgEAAwIAA20AAz0E",
+  "tg_message_id": 446,
   "created": 1797962196769
  },
  {
@@ -8019,9 +8019,9 @@
   "url": "https://www.youtube.com/watch?v=S0tl5tnQhYE",
   "thumb_url": "https://i.ytimg.com/vi/S0tl5tnQhYE/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=S0tl5tnQhYE",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAb9rK-XpM763yLmgrGhz0ygy2jVQLQACUh1rG29qYVWPqnPx_x7NjgEAAwIAA20AAz0E",
+  "tg_message_id": 447,
   "created": 1797961596505
  },
  {
@@ -8047,9 +8047,9 @@
   "url": "https://www.youtube.com/watch?v=U1j28IQzmiY",
   "thumb_url": "https://i.ytimg.com/vi/U1j28IQzmiY/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=U1j28IQzmiY",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAcBrK-Xt8AresA7Ppj4oWurRuzt0jgACUx1rG29qYVVZ1BSv0GpkjAEAAwIAA20AAz0E",
+  "tg_message_id": 448,
   "created": 1797960996360
  },
  {
@@ -8201,9 +8201,9 @@
   "url": "https://www.youtube.com/watch?v=-khj8ZvbQJ4",
   "thumb_url": "https://i.ytimg.com/vi/-khj8ZvbQJ4/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=-khj8ZvbQJ4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAcFrK-Xxm6pVU1zhRvjKUA-So535IwACVB1rG29qYVW3HRa1jeh_3QEAAwIAA20AAz0E",
+  "tg_message_id": 449,
   "created": 1797959797366
  },
  {
@@ -8216,9 +8216,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a9/36/40/a9364051-d6a1-7d13-ccd9-15070ce18c48/21UMGIM46180.rgb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/60/d7/6c60d7ba-a073-6d40-f488-24c1f50666df/mzaf_16944222524882774634.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/rookie-of-the-year/1569550934?i=1569550936&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAcJrK-X14I1cy_2RYFKoQMnZ2-35iAACVR1rG29qYVW5raf-IT_tFQEAAwIAA3gAAz0E",
+  "tg_message_id": 450,
   "created": 1797959796517
  },
  {
@@ -8231,9 +8231,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fc/38/e6/fc38e60e-02f5-882d-689b-f8f40f842a3e/16UMGIM12432.rgb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/b2/7c/68b27c4c-141d-e1f0-3612-6efbc385b005/mzaf_13259722179341909791.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/dangerous-woman/1440843597?i=1440843916&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAcNrK-X5N8fXjq9TNUopJXCLayzelQACVh1rG29qYVXywvmVCmgwzwEAAwIAA3gAAz0E",
+  "tg_message_id": 451,
   "created": 1797959796517
  },
  {
@@ -8246,9 +8246,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bf/39/ec/bf39ecbc-7c58-42dd-bd6c-d1bee9a94f2d/4050538951011.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/ca/45/25ca4558-f631-e731-b550-b438f78806cf/mzaf_6086604419982259769.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/dragging-these-roots/1696265296?i=1696265298&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAcRrK-X9GliLwVvpRfjNKPfIRDFNIgACVx1rG29qYVV_FBu6_AejbAEAAwIAA3gAAz0E",
+  "tg_message_id": 452,
   "created": 1797959796517
  },
  {
@@ -8260,9 +8260,9 @@
   "url": "https://www.youtube.com/watch?v=bU83epcN8ao",
   "thumb_url": "https://i.ytimg.com/vi/bU83epcN8ao/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=bU83epcN8ao",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAcVrK-YBnxkICjgmhqoFZt3Jb2hNggACWB1rG29qYVW3bsDPJD7F9wEAAwIAA20AAz0E",
+  "tg_message_id": 453,
   "created": 1797959495950
  },
  {
@@ -8414,9 +8414,9 @@
   "url": "https://www.youtube.com/watch?v=FiW3U0EPSLE",
   "thumb_url": "https://i.ytimg.com/vi/FiW3U0EPSLE/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=FiW3U0EPSLE",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAcZrK-YFkoa1et-i5ZKs8pimZ5uw-gACWR1rG29qYVXW3TI-8xozbwEAAwIAA20AAz0E",
+  "tg_message_id": 454,
   "created": 1797958896761
  },
  {
@@ -8568,9 +8568,9 @@
   "url": "https://www.youtube.com/watch?v=WzxfS3Cbjn4",
   "thumb_url": "https://i.ytimg.com/vi/WzxfS3Cbjn4/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=WzxfS3Cbjn4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAcdrK-YJMfVD4iY1jWXo3NrY02gJJgACWh1rG29qYVWesUWlAAFT1wgBAAMCAANtAAM9BA",
+  "tg_message_id": 455,
   "created": 1797957995908
  },
  {
@@ -8582,9 +8582,9 @@
   "url": "https://www.youtube.com/watch?v=d4klv8vDRQg",
   "thumb_url": "https://i.ytimg.com/vi/d4klv8vDRQg/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=d4klv8vDRQg",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAchrK-YNm4h0W3REzW19O5xMTnrbewACWx1rG29qYVW8DVap2sDCnQEAAwIAA20AAz0E",
+  "tg_message_id": 456,
   "created": 1797957995226
  },
  {
@@ -8736,9 +8736,9 @@
   "url": "https://www.youtube.com/watch?v=ZjSzIaZ9_0U",
   "thumb_url": "https://i.ytimg.com/vi/ZjSzIaZ9_0U/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=ZjSzIaZ9_0U",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAclrK-YSuh5f8P1PlaO2vXPPuuZjTAACXB1rG29qYVXhAAF3oT7CPrYBAAMCAANtAAM9BA",
+  "tg_message_id": 457,
   "created": 1797957696303
  },
  {
@@ -8750,9 +8750,9 @@
   "url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
   "thumb_url": "https://i.ytimg.com/vi/yW3DHx51x-o/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAcprK-YWpPytcyXDFwQaZuENEQIQ7AACXR1rG29qYVUNwRblGNv0qAEAAwIAA20AAz0E",
+  "tg_message_id": 458,
   "created": 1797957695318
  },
  {
@@ -8764,9 +8764,9 @@
   "url": "https://www.youtube.com/watch?v=1n_C8e7VYaM",
   "thumb_url": "https://i.ytimg.com/vi/1n_C8e7VYaM/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=1n_C8e7VYaM",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACActrK-YaX-CZSjk8ur9oT5S6kQ-9JwACXh1rG29qYVWDrKsqBnntKAEAAwIAA3gAAz0E",
+  "tg_message_id": 459,
   "created": 1797957396379
  },
  {
@@ -8778,9 +8778,9 @@
   "url": "https://www.youtube.com/watch?v=SsR2Z6bfngY",
   "thumb_url": "https://i.ytimg.com/vi/SsR2Z6bfngY/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=SsR2Z6bfngY",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAcxrK-YeNf3H1_ng4tcXH9lZ95i2NwACXx1rG29qYVW9jTgRj9T0OwEAAwIAA20AAz0E",
+  "tg_message_id": 460,
   "created": 1797957395779
  },
  {
@@ -8792,9 +8792,9 @@
   "url": "https://www.youtube.com/watch?v=kFw9bk3qOP0",
   "thumb_url": "https://i.ytimg.com/vi/kFw9bk3qOP0/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=kFw9bk3qOP0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAc1rK-Yic_cpjjVGKWBW6vXX1YpbbQACYB1rG29qYVUMiv3vRwVjMAEAAwIAA3gAAz0E",
+  "tg_message_id": 461,
   "created": 1797957395779
  },
  {
@@ -8806,9 +8806,9 @@
   "url": "https://www.youtube.com/watch?v=-5o21cSIDBM",
   "thumb_url": "https://i.ytimg.com/vi/-5o21cSIDBM/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=-5o21cSIDBM",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAc5rK-Ymao4pbSg4q8Ey0Yb0oN5GcgACYR1rG29qYVUYxHiFXpa_bQEAAwIAA3gAAz0E",
+  "tg_message_id": 462,
   "created": 1797957395779
  },
  {
@@ -8946,9 +8946,9 @@
   "url": "https://www.youtube.com/watch?v=15rh2PQDNik",
   "thumb_url": "https://i.ytimg.com/vi/15rh2PQDNik/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=15rh2PQDNik",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAc9rK-Yq6Kho0MqE9FxWpb_Vp1-vqwACYh1rG29qYVVYeJRIg6sajQEAAwIAA20AAz0E",
+  "tg_message_id": 463,
   "created": 1797956195836
  },
  {
@@ -8960,9 +8960,9 @@
   "url": "https://www.youtube.com/watch?v=YYvq8n1PKjk",
   "thumb_url": "https://i.ytimg.com/vi/YYvq8n1PKjk/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=YYvq8n1PKjk",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdBrK-Yus2QFJKItAdeCaTxzKpPRpQACYx1rG29qYVUTBZfsdJ7LCwEAAwIAA20AAz0E",
+  "tg_message_id": 464,
   "created": 1797955595699
  },
  {
@@ -8974,9 +8974,9 @@
   "url": "https://www.youtube.com/watch?v=IEh56cuUtUA",
   "thumb_url": "https://i.ytimg.com/vi/IEh56cuUtUA/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=IEh56cuUtUA",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdFrK-YyGXRKCBmyZuMfUprJ3nc-qQACZB1rG29qYVV-k5W1yYvmtAEAAwIAA20AAz0E",
+  "tg_message_id": 465,
   "created": 1797954996013
  },
  {
@@ -8988,9 +8988,9 @@
   "url": "https://www.youtube.com/watch?v=p-olWL9pib0",
   "thumb_url": "https://i.ytimg.com/vi/p-olWL9pib0/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=p-olWL9pib0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdJrK-Y2occYfIiMvDFUyT1icfqYKAACZR1rG29qYVV-RWJ-xd-rFQEAAwIAA20AAz0E",
+  "tg_message_id": 466,
   "created": 1797954995368
  },
  {
@@ -9002,9 +9002,9 @@
   "url": "https://www.youtube.com/watch?v=C7Y1q5cJrKM",
   "thumb_url": "https://i.ytimg.com/vi/C7Y1q5cJrKM/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=C7Y1q5cJrKM",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdNrK-Y6hF2fp4moZnzkey6FzzSKqQACZh1rG29qYVXWIfxntsQ-RgEAAwIAA3gAAz0E",
+  "tg_message_id": 467,
   "created": 1797954995323
  },
  {
@@ -9156,9 +9156,9 @@
   "url": "https://www.youtube.com/watch?v=_WJ7rBaAC_Y",
   "thumb_url": "https://i.ytimg.com/vi/_WJ7rBaAC_Y/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=_WJ7rBaAC_Y",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdRrK-Y-YiFBaZLcmrajHI8AAcVLH88AAmcdaxtvamFVdvgeDF0SxUMBAAMCAANtAAM9BA",
+  "tg_message_id": 468,
   "created": 1797954696126
  },
  {
@@ -9170,9 +9170,9 @@
   "url": "https://www.youtube.com/watch?v=yhGPepgKJIA",
   "thumb_url": "https://i.ytimg.com/vi/yhGPepgKJIA/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=yhGPepgKJIA",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdVrK-ZCccO4v-iVJ69SSM1NJEEnXQACaB1rG29qYVVwbftTwSTGowEAAwIAA20AAz0E",
+  "tg_message_id": 469,
   "created": 1797954696126
  },
  {
@@ -9184,9 +9184,9 @@
   "url": "https://www.youtube.com/watch?v=81EiSr495Ck",
   "thumb_url": "https://i.ytimg.com/vi/81EiSr495Ck/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=81EiSr495Ck",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdZrK-ZHBjy4yguhtECShSp_do_mGgACaR1rG29qYVXt7zz0NQOUOgEAAwIAA20AAz0E",
+  "tg_message_id": 470,
   "created": 1797954696126
  },
  {
@@ -9198,9 +9198,9 @@
   "url": "https://www.youtube.com/watch?v=2U-znILCZFM",
   "thumb_url": "https://i.ytimg.com/vi/2U-znILCZFM/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=2U-znILCZFM",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAddrK-ZLHzJiI8YcwDCK4PAOAAEPbbUAAmodaxtvamFVeHfA7qG64bABAAMCAANtAAM9BA",
+  "tg_message_id": 471,
   "created": 1797954395887
  },
  {
@@ -9212,9 +9212,9 @@
   "url": "https://www.youtube.com/watch?v=e8eSfqaaGXQ",
   "thumb_url": "https://i.ytimg.com/vi/e8eSfqaaGXQ/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=e8eSfqaaGXQ",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdhrK-ZPSkKys3lCEA5Oy41S0ldZoAACax1rG29qYVX5zwRT12rpxgEAAwIAA20AAz0E",
+  "tg_message_id": 472,
   "created": 1797954395887
  },
  {
@@ -9226,9 +9226,9 @@
   "url": "https://www.youtube.com/watch?v=WXMdDy-_-O4",
   "thumb_url": "https://i.ytimg.com/vi/WXMdDy-_-O4/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=WXMdDy-_-O4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdlrK-ZTf1MQ2HjyF3ywtyfZJVAUWQACbB1rG29qYVWGojPXjTYhIAEAAwIAA20AAz0E",
+  "tg_message_id": 473,
   "created": 1797954095932
  },
  {
@@ -9240,9 +9240,9 @@
   "url": "https://www.youtube.com/watch?v=rDAJ4zKpgr0",
   "thumb_url": "https://i.ytimg.com/vi/rDAJ4zKpgr0/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=rDAJ4zKpgr0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdprK-ZXPCuUOz51OAKiI4KlQjrQbgACbR1rG29qYVX4FMJEyooxNQEAAwIAA3gAAz0E",
+  "tg_message_id": 474,
   "created": 1797954095932
  },
  {
@@ -9254,9 +9254,9 @@
   "url": "https://www.youtube.com/watch?v=JQ3kaeb3O7s",
   "thumb_url": "https://i.ytimg.com/vi/JQ3kaeb3O7s/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=JQ3kaeb3O7s",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdtrK-ZbVbMIJ3DQ37w81M4RMQpSzwACbh1rG29qYVW5H7I4wiedzQEAAwIAA3gAAz0E",
+  "tg_message_id": 475,
   "created": 1797953795988
  },
  {
@@ -9268,9 +9268,9 @@
   "url": "https://www.youtube.com/watch?v=nwhL0DWi1FY",
   "thumb_url": "https://i.ytimg.com/vi/nwhL0DWi1FY/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=nwhL0DWi1FY",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAdxrK-ZfAh7IAdCjHaJEqHFI9a_DZgACbx1rG29qYVUxQhH65bbIsgEAAwIAA3gAAz0E",
+  "tg_message_id": 476,
   "created": 1797953795988
  },
  {
@@ -9282,9 +9282,9 @@
   "url": "https://www.youtube.com/watch?v=LFToko-ksWI",
   "thumb_url": "https://i.ytimg.com/vi/LFToko-ksWI/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=LFToko-ksWI",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAd1rK-Zj0XGltMlc1ha_RWhtvckKpQACcB1rG29qYVXOES0maBmsxAEAAwIAA20AAz0E",
+  "tg_message_id": 477,
   "created": 1797953795402
  },
  {
@@ -9296,9 +9296,9 @@
   "url": "https://www.youtube.com/watch?v=zPFnEmCoYPQ",
   "thumb_url": "https://i.ytimg.com/vi/zPFnEmCoYPQ/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=zPFnEmCoYPQ",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAd5rK-ZnlEffZybS8g5NFa7INh3OMAACcR1rG29qYVVsR3CluAZzvgEAAwIAA20AAz0E",
+  "tg_message_id": 478,
   "created": 1797953495778
  },
  {
@@ -9310,9 +9310,9 @@
   "url": "https://www.youtube.com/watch?v=QGgCRu_MhXQ",
   "thumb_url": "https://i.ytimg.com/vi/QGgCRu_MhXQ/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=QGgCRu_MhXQ",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAd9rK-ZruwwxJF5p2qUOAV-9cY2ACAACch1rG29qYVXYPfbISYt_DAEAAwIAA20AAz0E",
+  "tg_message_id": 479,
   "created": 1797953495778
  },
  {
@@ -9324,9 +9324,9 @@
   "url": "https://www.youtube.com/watch?v=vNFvFLeBR2s",
   "thumb_url": "https://i.ytimg.com/vi/vNFvFLeBR2s/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=vNFvFLeBR2s",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAeBrK-ZvWbQf7bwAAdFO9izCsS7yzGgAAnMdaxtvamFVSAS516kvMBoBAAMCAAN4AAM9BA",
+  "tg_message_id": 480,
   "created": 1797953495778
  },
  {
@@ -9478,9 +9478,9 @@
   "url": "https://www.youtube.com/watch?v=xeslcyGAE3M",
   "thumb_url": "https://i.ytimg.com/vi/xeslcyGAE3M/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=xeslcyGAE3M",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAeFrK-Z02RKTxwUQElR9ba4iOQbKFAACdR1rG29qYVWQ1AABlCeAn3MBAAMCAANtAAM9BA",
+  "tg_message_id": 481,
   "created": 1797953196744
  },
  {
@@ -9492,9 +9492,9 @@
   "url": "https://www.youtube.com/watch?v=vwyPoNchE5s",
   "thumb_url": "https://i.ytimg.com/vi/vwyPoNchE5s/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=vwyPoNchE5s",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAeJrK-Z4BsSnNOcqXNEAAdiNzP7kB_gAAnYdaxtvamFVmNjFO413l3gBAAMCAANtAAM9BA",
+  "tg_message_id": 482,
   "created": 1797953196063
  },
  {
@@ -9506,9 +9506,9 @@
   "url": "https://www.youtube.com/watch?v=ba1jQMbzOQ0",
   "thumb_url": "https://i.ytimg.com/vi/ba1jQMbzOQ0/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=ba1jQMbzOQ0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAeNrK-Z8QhRn8abtMIj6_H8rmJwWpQACdx1rG29qYVXaqgOFb9ObZgEAAwIAA20AAz0E",
+  "tg_message_id": 483,
   "created": 1797952595639
  },
  {
@@ -9660,9 +9660,9 @@
   "url": "https://www.youtube.com/watch?v=Oteop6ROT9I",
   "thumb_url": "https://i.ytimg.com/vi/Oteop6ROT9I/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=Oteop6ROT9I",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAeRrK-aAiGuWsAbdumNCUKQk5a85zgACeB1rG29qYVXlsSCpBH4uDAEAAwIAA20AAz0E",
+  "tg_message_id": 484,
   "created": 1797951995749
  },
  {
@@ -9814,9 +9814,9 @@
   "url": "https://www.youtube.com/watch?v=e2d071NrKe4",
   "thumb_url": "https://i.ytimg.com/vi/e2d071NrKe4/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=e2d071NrKe4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAeVrK-aEW6ZOhjMpVT_fxUx7XsGgvgACeR1rG29qYVXvvRp5LRRfQAEAAwIAA20AAz0E",
+  "tg_message_id": 485,
   "created": 1797951696251
  },
  {
@@ -9828,9 +9828,9 @@
   "url": "https://www.youtube.com/watch?v=ciw2UPmybsw",
   "thumb_url": "https://i.ytimg.com/vi/ciw2UPmybsw/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=ciw2UPmybsw",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAeZrK-aIegZ39UJ5ykFiW2z0WQPxgQACeh1rG29qYVUmw-jv44JviwEAAwIAA20AAz0E",
+  "tg_message_id": 486,
   "created": 1797951696016
  },
  {
@@ -9842,9 +9842,9 @@
   "url": "https://www.youtube.com/watch?v=xvCSDpnL4H0",
   "thumb_url": "https://i.ytimg.com/vi/xvCSDpnL4H0/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=xvCSDpnL4H0",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAedrK-aMz7_9MPQengatp-v1Wds8qwACex1rG29qYVWqh3CnqJZvaAEAAwIAA20AAz0E",
+  "tg_message_id": 487,
   "created": 1797951695353
  },
  {
@@ -9856,9 +9856,9 @@
   "url": "https://www.youtube.com/watch?v=SFnH8IkCZsk",
   "thumb_url": "https://i.ytimg.com/vi/SFnH8IkCZsk/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=SFnH8IkCZsk",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAehrK-aQUIZ8pChKw5WQZJMgI9wS0wACfB1rG29qYVW-5-bg88en5wEAAwIAA3gAAz0E",
+  "tg_message_id": 488,
   "created": 1797951695353
  },
  {
@@ -9870,9 +9870,9 @@
   "url": "https://www.youtube.com/watch?v=8-6LEyDqQNU",
   "thumb_url": "https://i.ytimg.com/vi/8-6LEyDqQNU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=8-6LEyDqQNU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAelrK-aUASv6eXCaB89oMQyKUhsyVwACfR1rG29qYVV2iQ7b6uD2PAEAAwIAA20AAz0E",
+  "tg_message_id": 489,
   "created": 1797951095094
  },
  {
@@ -9884,9 +9884,9 @@
   "url": "https://www.youtube.com/watch?v=twE2-7mUW3w",
   "thumb_url": "https://i.ytimg.com/vi/twE2-7mUW3w/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=twE2-7mUW3w",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAeprK-aZN2OTlEwnOoLXIcr-Jy4kJQACfh1rG29qYVVACyeufiUHkAEAAwIAA3gAAz0E",
+  "tg_message_id": 490,
   "created": 1797951095094
  },
  {
@@ -9899,9 +9899,9 @@
   "thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a2/8d/7c/a28d7cf3-b9a3-9232-0414-771ead69a46c/06PNDIM00133.rgb.jpg/400x400bb.jpg",
   "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/36/68/0f36686c-5e20-6fa3-86d8-0aa19a1a8025/mzaf_12152013571508836328.plus.aac.p.m4a",
   "source_url": "https://music.apple.com/us/album/ill-make-a-man-out-of-you/1440662312?i=1440662805&uo=4",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAetrK-admTz5tUT1Dt6iMKu70iFu6wACfx1rG29qYVVtLysjnWLN-QEAAwIAA3gAAz0E",
+  "tg_message_id": 491,
   "created": 1797950795433
  },
  {
@@ -9927,9 +9927,9 @@
   "url": "https://www.youtube.com/watch?v=3vzq-o9ZDU8",
   "thumb_url": "https://i.ytimg.com/vi/3vzq-o9ZDU8/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=3vzq-o9ZDU8",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAexrK-ahNkoqDz1psx5YyRAK7ZhRGQACgB1rG29qYVVORcF6BHXNuwEAAwIAA20AAz0E",
+  "tg_message_id": 492,
   "created": 1797950495943
  },
  {
@@ -10081,9 +10081,9 @@
   "url": "https://www.youtube.com/watch?v=cUQxfVr1tWM",
   "thumb_url": "https://i.ytimg.com/vi/cUQxfVr1tWM/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=cUQxfVr1tWM",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAe1rK-alK5NFlYIp9V_4TjmO7bDC3AACgR1rG29qYVXtInV_AduaGgEAAwIAA20AAz0E",
+  "tg_message_id": 493,
   "created": 1797950195771
  },
  {
@@ -10095,9 +10095,9 @@
   "url": "https://www.youtube.com/watch?v=5pFhg48mRLU",
   "thumb_url": "https://i.ytimg.com/vi/5pFhg48mRLU/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=5pFhg48mRLU",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAe5rK-apIpuSL5GQWo2pQKutWS6RhAACgh1rG29qYVX6I-RtbetUOgEAAwIAA3gAAz0E",
+  "tg_message_id": 494,
   "created": 1797950195771
  },
  {
@@ -10109,9 +10109,9 @@
   "url": "https://www.youtube.com/watch?v=XRUNyPm9RxI",
   "thumb_url": "https://i.ytimg.com/vi/XRUNyPm9RxI/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=XRUNyPm9RxI",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAe9rK-auL1XjfIc62q9lZbhrGKtGuwACgx1rG29qYVVxd5vc8vOw_gEAAwIAA3gAAz0E",
+  "tg_message_id": 495,
   "created": 1797950195750
  },
  {
@@ -10123,9 +10123,9 @@
   "url": "https://www.youtube.com/watch?v=taBWB2KdgHI",
   "thumb_url": "https://i.ytimg.com/vi/taBWB2KdgHI/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=taBWB2KdgHI",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAfBrK-ayFsNGSqUoc1gWDDK77M8Q6AAChB1rG29qYVVMgy6ZHUgElAEAAwIAA20AAz0E",
+  "tg_message_id": 496,
   "created": 1797950195750
  },
  {
@@ -10137,9 +10137,9 @@
   "url": "https://www.youtube.com/watch?v=GgKIzfFdRUs",
   "thumb_url": "https://i.ytimg.com/vi/GgKIzfFdRUs/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=GgKIzfFdRUs",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAfFrK-a25l9XZst2tocXRlJbFNfOlAAChR1rG29qYVXPF8muP-nOsQEAAwIAA3gAAz0E",
+  "tg_message_id": 497,
   "created": 1797950195750
  },
  {
@@ -10151,9 +10151,9 @@
   "url": "https://www.youtube.com/watch?v=EVpDHKCbmlQ",
   "thumb_url": "https://i.ytimg.com/vi/EVpDHKCbmlQ/hqdefault.jpg",
   "source_url": "https://www.youtube.com/watch?v=EVpDHKCbmlQ",
-  "tg_state": "none",
-  "tg_file_id": "",
-  "tg_message_id": 0,
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACAfJrK-a6CQP2XM-cGpEeF1eg2j12GgAChh1rG29qYVXwJr8qgKZ60wEAAwIAA20AAz0E",
+  "tg_message_id": 498,
   "created": 1797950195114
  },
  {
