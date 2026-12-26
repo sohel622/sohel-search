@@ -1,5 +1,47 @@
 [
  {
+  "id": "web_9ea7cfeb9ca078f7",
+  "type": "website",
+  "title": "business - WordReference 영-한 사전",
+  "keywords": "ব্যবসা business market বাজার website ওয়েবসাইট business - wordreference 영-한 사전",
+  "category": "ব্যবসা",
+  "url": "https://www.wordreference.com/enko/business",
+  "thumb_url": "",
+  "source_url": "https://www.wordreference.com/enko/business",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798265772892
+ },
+ {
+  "id": "web_9ceb697c8fb00266",
+  "type": "website",
+  "title": "What Is a Business? Overview, Types, Examples - The Motley Fool",
+  "keywords": "ব্যবসা business market বাজার website ওয়েবসাইট what is a business? overview, types, examples - the motley fool",
+  "category": "ব্যবসা",
+  "url": "https://www.fool.com/terms/b/business/?msockid=12ae217ad4ae6e3414783941d5656f4f",
+  "thumb_url": "",
+  "source_url": "https://www.fool.com/terms/b/business/?msockid=12ae217ad4ae6e3414783941d5656f4f",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798265772892
+ },
+ {
+  "id": "vid_zCr4cGVShso",
+  "type": "video",
+  "title": "Families uniting in Bangladesh - Travel vlog (Part 2)",
+  "keywords": "ভিডিও video youtube বাংলাদেশ Bangladesh Dhaka ঢাকা families uniting in bangladesh - travel vlog (part 2)",
+  "category": "ভিডিও",
+  "url": "https://www.youtube.com/watch?v=zCr4cGVShso",
+  "thumb_url": "https://i.ytimg.com/vi/zCr4cGVShso/hqdefault.jpg",
+  "source_url": "https://www.youtube.com/watch?v=zCr4cGVShso",
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACEcFrL1uu3_d4RcuasPBIJ_LAidesaAAChBRrG-yOeFW5uh9qTxwQgwEAAwIAA20AAz0E",
+  "tg_message_id": 4545,
+  "created": 1798265709977
+ },
+ {
   "id": "vid_EX8h5P1CN5Q",
   "type": "video",
   "title": "Australia vs New Zealand 3rd Test, Day 1 Highlights | AUS VS NZ | Full Highlights ",
