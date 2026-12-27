@@ -1,5 +1,33 @@
 [
  {
+  "id": "web_6cb29e62bc0aa5ba",
+  "type": "website",
+  "title": "Movie Showtimes and Theaters near Long Beach, CA | Fandango",
+  "keywords": "সিনেমা movie film ছবি website ওয়েবসাইট movie showtimes and theaters near long beach, ca | fandango",
+  "category": "সিনেমা",
+  "url": "https://www.fandango.com/long-beach_ca_movietimes",
+  "thumb_url": "",
+  "source_url": "https://www.fandango.com/long-beach_ca_movietimes",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798351291625
+ },
+ {
+  "id": "web_d67420d04a4cec8c",
+  "type": "website",
+  "title": "Regal Long Beach Movie Tickets and Showtimes | Regal",
+  "keywords": "সিনেমা movie film ছবি website ওয়েবসাইট regal long beach movie tickets and showtimes | regal",
+  "category": "সিনেমা",
+  "url": "https://www.regmovies.com/theatres/regal-edwards-long-beach-1042",
+  "thumb_url": "",
+  "source_url": "https://www.regmovies.com/theatres/regal-edwards-long-beach-1042",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798351291625
+ },
+ {
   "id": "web_048e881539281ede",
   "type": "website",
   "title": "Washington State Department of Health",
