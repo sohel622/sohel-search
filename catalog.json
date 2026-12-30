@@ -1,5 +1,33 @@
 [
  {
+  "id": "web_26124c4dd75e5fe6",
+  "type": "website",
+  "title": "Premiere Cinemas | Premiere Cinema Lubbock + IMAX & Pizza Pub …",
+  "keywords": "সিনেমা movie film ছবি website ওয়েবসাইট premiere cinemas | premiere cinema lubbock + imax & pizza pub …",
+  "category": "সিনেমা",
+  "url": "https://www.pccmovies.com/movie-theater/lubbock",
+  "thumb_url": "",
+  "source_url": "https://www.pccmovies.com/movie-theater/lubbock",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798611484723
+ },
+ {
+  "id": "vid_vAhqPD4S76c",
+  "type": "video",
+  "title": "THE BEST UPCOMING MOVIES 2026 & 2027 (Trailers)",
+  "keywords": "ভিডিও video youtube সিনেমা movie film ছবি the best upcoming movies 2026 & 2027 (trailers)",
+  "category": "ভিডিও",
+  "url": "https://www.youtube.com/watch?v=vAhqPD4S76c",
+  "thumb_url": "https://i.ytimg.com/vi/vAhqPD4S76c/hqdefault.jpg",
+  "source_url": "https://www.youtube.com/watch?v=vAhqPD4S76c",
+  "tg_state": "uploaded",
+  "tg_file_id": "AgACAgUAAyEGAAMBZQ9oRAACFlNrNKIdpRSZ7oBXLk3YieDypuK7UgACTRRrG4tuqFVjwNMKjXqjFAEAAwIAA3gAAz0E",
+  "tg_message_id": 5715,
+  "created": 1798611420537
+ },
+ {
   "id": "web_7318b756a805a809",
   "type": "website",
   "title": "City of Dhaka Bangladesh – Complete Guide",
