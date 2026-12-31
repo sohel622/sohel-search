@@ -1,5 +1,33 @@
 [
  {
+  "id": "web_1a9d5aaef43dce7e",
+  "type": "website",
+  "title": "Business - The New York Times",
+  "keywords": "ব্যবসা business market বাজার website ওয়েবসাইট business - the new york times",
+  "category": "ব্যবসা",
+  "url": "https://www.nytimes.com/section/business",
+  "thumb_url": "",
+  "source_url": "https://www.nytimes.com/section/business",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798760238501
+ },
+ {
+  "id": "web_ee27c60aae38585c",
+  "type": "website",
+  "title": "Business - The Washington Post",
+  "keywords": "ব্যবসা business market বাজার website ওয়েবসাইট business - the washington post",
+  "category": "ব্যবসা",
+  "url": "https://www.washingtonpost.com/business/",
+  "thumb_url": "",
+  "source_url": "https://www.washingtonpost.com/business/",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798760238501
+ },
+ {
   "id": "vid__ypYb5Aotw0",
   "type": "video",
   "title": "My Top 5 Most-Watched Motorcycle Reviews of 2026",
