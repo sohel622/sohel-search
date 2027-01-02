@@ -1,5 +1,19 @@
 [
  {
+  "id": "web_69ec106c4ecfd0b0",
+  "type": "website",
+  "title": "Movie News & Latest Updates | The Direct",
+  "keywords": "সিনেমা movie film ছবি website ওয়েবসাইট movie news & latest updates | the direct",
+  "category": "সিনেমা",
+  "url": "https://thedirect.com/movie/",
+  "thumb_url": "",
+  "source_url": "https://thedirect.com/movie/",
+  "tg_state": "none",
+  "tg_file_id": "",
+  "tg_message_id": 0,
+  "created": 1798909134081
+ },
+ {
   "id": "web_95bf66a1dd95f609",
   "type": "website",
   "title": "Regal UA Sheepshead Bay Movie Tickets and Showtimes | Regal",
